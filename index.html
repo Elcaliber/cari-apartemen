@@ -54,6 +54,7 @@
   .tips ul{margin:0;padding-left:18px}
   footer{color:var(--muted);font-size:12px;margin-top:20px}
   @media (max-width:600px){ h1{font-size:21px} #map{height:280px} .sep{display:none} }
+.gi{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;background:#f1f5f9;border-radius:8px;padding:6px 8px;margin:6px 0;font-size:13px}.gi b{width:100%;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:#475569}.gi small{color:#64748b}
 </style>
 </head>
 <body>
@@ -73,7 +74,8 @@
     <select id="sort">
       <option value="min">Termurah dulu</option>
       <option value="max">Termahal dulu</option>
-      <option value="jarak">Paling dekat Jakpus</option>
+      <option value="gi">Paling cepat ke Grand Indonesia</option>
+      <option value="jarak">Paling dekat Monas</option>
     </select>
     <input type="search" id="q" placeholder="Cari nama / daerah…">
     <button class="chip" id="favOnly" aria-pressed="false">★ Favorit</button>
@@ -90,6 +92,7 @@
       <li>Harga "mulai dari" yang paling murah sering berlaku untuk kontrak 12 bulan bayar di muka. Sewa bulanan fleksibel biasanya 10–30% lebih mahal.</li>
       <li>Tanyakan: sudah termasuk IPL/service charge? Listrik token atau pascabayar? Deposit berapa bulan? Minimal sewa 6 atau 12 bulan?</li>
       <li>Coba jalan dari apartemen ke kantor di jam berangkat (07.00–08.00) — macet Jakbar/Puri ke Jakpus bisa beda jauh dari Google Maps siang hari.</li>
+      <li>Waktu ke Grand Indonesia = perkiraan dari jarak rute jalan (OpenStreetMap). Angka kecil = jalan lancar, angka besar = jam sibuk (07.00–09.00 &amp; 17.00–19.00). Motor dihitung tanpa tol. Mobil kena ganjil-genap di Thamrin (06.00–10.00 &amp; 16.00–21.00).</li>
       <li>Tekan ★ untuk simpan shortlist (tersimpan di browser masing-masing).</li>
     </ul>
   </section>
@@ -105,6 +108,7 @@ const AREAS = [
   {key:"Puri", label:"Puri", cls:"t-puri", color:"#7c3aed"},
 ];
 const TIPES = ["Studio","1BR","2BR","3BR"];
+const rg = x => x[0]===x[1] ? `±${x[0]} mnt` : `${x[0]}–${x[1]} mnt`;
 const MONAS = [-6.1754, 106.8272]; // titik tengah Jakpus sebagai patokan jarak
 const rp = n => "Rp " + Math.round(n).toLocaleString("id-ID");
 const jt = n => (n/1e6).toLocaleString("id-ID",{maximumFractionDigits:1}) + " jt";
@@ -133,6 +137,7 @@ favOnly.onclick = () => { state.favOnly=!state.favOnly; favOnly.setAttribute("ar
 const map = L.map("map",{scrollWheelZoom:false}).setView([-6.18,106.78],12);
 L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"© OpenStreetMap"}).addTo(map);
 L.marker(MONAS,{title:"Monas (patokan Jakpus)"}).addTo(map).bindPopup("<b>Monas</b><br>Patokan jarak ke Jakpus");
+L.marker([-6.1951,106.8209],{title:"Grand Indonesia"}).addTo(map).bindPopup("<b>Grand Indonesia</b><br>Patokan waktu tempuh motor & mobil");
 const layer = L.layerGroup().addTo(map);
 
 function filtered(){
@@ -140,7 +145,7 @@ function filtered(){
     && (!state.favOnly || favs.has(d.nama+"|"+d.tipe))
     && (!state.q || (d.nama+" "+d.kecamatan+" "+d.area+" "+(d.catatan||"")).toLowerCase().includes(state.q)));
   const s = state.sort;
-  r.sort((a,b)=> s==="max" ? b.harga_min-a.harga_min : s==="jarak" ? (a.jarak??99)-(b.jarak??99) : a.harga_min-b.harga_min);
+  r.sort((a,b)=> s==="max" ? b.harga_min-a.harga_min : s==="gi" ? ((a.gi?.motor[0]??999)-(b.gi?.motor[0]??999)) || ((a.gi?.mobil[0]??999)-(b.gi?.mobil[0]??999)) : s==="jarak" ? (a.jarak??99)-(b.jarak??99) : a.harga_min-b.harga_min);
   return r;
 }
 
@@ -169,6 +174,7 @@ function render(){
       <div class="name">${d.nama}</div>
       <div class="price">${rp(d.harga_min)}${d.harga_max&&d.harga_max>d.harga_min?` <small>– ${rp(d.harga_max)} /bln</small>`:` <small>/bln</small>`}</div>
       <div class="meta">📍 ${d.kecamatan||""}${d.jarak!=null?` · ±${d.jarak.toFixed(1)} km dari Monas`:""}</div>
+      ${d.gi?`<div class="gi"><b>Ke Grand Indonesia</b><span>🏍️ ${rg(d.gi.motor)} <small>(${d.gi.motor_km} km)</small></span><span>🚗 ${rg(d.gi.mobil)} <small>(${d.gi.mobil_km} km)</small></span></div>`:""}
       <div class="meta">🚆 ${d.akses||"-"}</div>
       <div class="note">${d.catatan||""}</div>
       ${d.sumber?`<a href="${d.sumber}" target="_blank" rel="noopener">Lihat sumber listing ↗</a>`:""}`;
@@ -177,7 +183,7 @@ function render(){
     list.appendChild(c);
     if(d.lat && d.lng){
       const m = L.circleMarker([d.lat,d.lng],{radius:8,color:"#fff",weight:2,fillColor:a.color,fillOpacity:.9}).addTo(layer)
-        .bindPopup(`<b>${d.nama}</b><br>${d.tipe} · ${rp(d.harga_min)}/bln`);
+        .bindPopup(`<b>${d.nama}</b><br>${d.tipe} · ${rp(d.harga_min)}/bln${d.gi?`<br>Ke GI: 🏍️ ${rg(d.gi.motor)} · 🚗 ${rg(d.gi.mobil)}`:""}`);
       m.on("click",()=>{ const el=document.getElementById("c"+d.id); el.scrollIntoView({behavior:"smooth",block:"center"});
         document.querySelectorAll(".card.hi").forEach(x=>x.classList.remove("hi")); el.classList.add("hi"); });
     }

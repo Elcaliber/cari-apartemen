@@ -1,0 +1,232 @@
+{
+ "-6.2075,106.8165": {
+  "car_km": 3.6,
+  "car_free_min": 4,
+  "motor_km": 2.3
+ },
+ "-6.201,106.799": {
+  "car_km": 8.5,
+  "car_free_min": 8,
+  "motor_km": 3.7
+ },
+ "-6.1975,106.742": {
+  "car_km": 14.1,
+  "car_free_min": 13,
+  "motor_km": 10.6
+ },
+ "-6.1975,106.856": {
+  "car_km": 8.0,
+  "car_free_min": 9,
+  "motor_km": 5.0
+ },
+ "-6.196,106.8175": {
+  "car_km": 0.7,
+  "car_free_min": 2,
+  "motor_km": 0.6
+ },
+ "-6.1955,106.75": {
+  "car_km": 13.3,
+  "car_free_min": 13,
+  "motor_km": 9.5
+ },
+ "-6.194,106.818": {
+  "car_km": 0.7,
+  "car_free_min": 2,
+  "motor_km": 0.4
+ },
+ "-6.194,106.839": {
+  "car_km": 3.3,
+  "car_free_min": 5,
+  "motor_km": 2.9
+ },
+ "-6.1935,106.855": {
+  "car_km": 7.2,
+  "car_free_min": 8,
+  "motor_km": 5.4
+ },
+ "-6.1925,106.8195": {
+  "car_km": 1.1,
+  "car_free_min": 3,
+  "motor_km": 0.5
+ },
+ "-6.192,106.7975": {
+  "car_km": 6.0,
+  "car_free_min": 6,
+  "motor_km": 3.5
+ },
+ "-6.1915,106.769": {
+  "car_km": 11.3,
+  "car_free_min": 11,
+  "motor_km": 7.4
+ },
+ "-6.188,106.7335": {
+  "car_km": 14.0,
+  "car_free_min": 14,
+  "motor_km": 12.2
+ },
+ "-6.188,106.738": {
+  "car_km": 13.3,
+  "car_free_min": 12,
+  "motor_km": 11.6
+ },
+ "-6.188,106.745": {
+  "car_km": 13.6,
+  "car_free_min": 13,
+  "motor_km": 10.4
+ },
+ "-6.183,106.76": {
+  "car_km": 11.6,
+  "car_free_min": 11,
+  "motor_km": 9.0
+ },
+ "-6.183,106.869": {
+  "car_km": 10.1,
+  "car_free_min": 12,
+  "motor_km": 7.0
+ },
+ "-6.18,106.765": {
+  "car_km": 11.4,
+  "car_free_min": 12,
+  "motor_km": 8.2
+ },
+ "-6.179,106.7915": {
+  "car_km": 9.3,
+  "car_free_min": 10,
+  "motor_km": 5.9
+ },
+ "-6.1765,106.7885": {
+  "car_km": 9.3,
+  "car_free_min": 10,
+  "motor_km": 6.6
+ },
+ "-6.1765,106.7905": {
+  "car_km": 9.3,
+  "car_free_min": 9,
+  "motor_km": 6.6
+ },
+ "-6.176,106.792": {
+  "car_km": 9.2,
+  "car_free_min": 9,
+  "motor_km": 6.2
+ },
+ "-6.1755,106.789": {
+  "car_km": 9.1,
+  "car_free_min": 9,
+  "motor_km": 6.7
+ },
+ "-6.175,106.736": {
+  "car_km": 16.7,
+  "car_free_min": 17,
+  "motor_km": 12.5
+ },
+ "-6.175,106.7905": {
+  "car_km": 9.1,
+  "car_free_min": 9,
+  "motor_km": 6.7
+ },
+ "-6.1745,106.733": {
+  "car_km": 16.1,
+  "car_free_min": 15,
+  "motor_km": 13.0
+ },
+ "-6.172,106.732": {
+  "car_km": 15.9,
+  "car_free_min": 15,
+  "motor_km": 13.3
+ },
+ "-6.17,106.72": {
+  "car_km": 18.2,
+  "car_free_min": 17,
+  "motor_km": 15.6
+ },
+ "-6.1665,106.8735": {
+  "car_km": 12.7,
+  "car_free_min": 13,
+  "motor_km": 7.9
+ },
+ "-6.161,106.845": {
+  "car_km": 7.2,
+  "car_free_min": 9,
+  "motor_km": 7.0
+ },
+ "-6.159,106.762": {
+  "car_km": 14.0,
+  "car_free_min": 12,
+  "motor_km": 10.0
+ },
+ "-6.158,106.847": {
+  "car_km": 7.8,
+  "car_free_min": 9,
+  "motor_km": 6.8
+ },
+ "-6.1555,106.856": {
+  "car_km": 9.3,
+  "car_free_min": 12,
+  "motor_km": 7.7
+ },
+ "-6.1545,106.852": {
+  "car_km": 9.8,
+  "car_free_min": 13,
+  "motor_km": 8.1
+ },
+ "-6.154,106.796": {
+  "car_km": 9.8,
+  "car_free_min": 9,
+  "motor_km": 6.8
+ },
+ "-6.1535,106.7215": {
+  "car_km": 16.2,
+  "car_free_min": 13,
+  "motor_km": 19.1
+ },
+ "-6.153,106.793": {
+  "car_km": 10.4,
+  "car_free_min": 10,
+  "motor_km": 10.6
+ },
+ "-6.153,106.851": {
+  "car_km": 9.1,
+  "car_free_min": 10,
+  "motor_km": 7.7
+ },
+ "-6.152,106.708": {
+  "car_km": 19.2,
+  "car_free_min": 18,
+  "motor_km": 21.3
+ },
+ "-6.152,106.816": {
+  "car_km": 7.4,
+  "car_free_min": 8,
+  "motor_km": 5.4
+ },
+ "-6.147,106.815": {
+  "car_km": 6.9,
+  "car_free_min": 8,
+  "motor_km": 6.1
+ },
+ "-6.145,106.847": {
+  "car_km": 11.2,
+  "car_free_min": 14,
+  "motor_km": 8.4
+ },
+ "-6.144,106.849": {
+  "car_km": 10.1,
+  "car_free_min": 11,
+  "motor_km": 8.7
+ },
+ "-6.139,106.733": {
+  "car_km": 17.4,
+  "car_free_min": 15,
+  "motor_km": 16.6
+ },
+ "-6.13,106.718": {
+  "car_km": 20.5,
+  "car_free_min": 20,
+  "motor_km": 18.8
+ },
+ "-6.124,106.705": {
+  "car_km": 22.1,
+  "car_free_min": 20,
+  "motor_km": 20.9
+ }
+}

@@ -13,7 +13,19 @@ window.APARTEMEN = [
   "catatan": "Paling murah di Jakbar, tapi jauh dari Jakpus dan Daan Mogot sering macet.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-green-park-view-apartment",
   "lat": -6.1535,
-  "lng": 106.7215
+  "lng": 106.7215,
+  "gi": {
+   "mobil_km": 16.2,
+   "mobil": [
+    45,
+    80
+   ],
+   "motor_km": 19.1,
+   "motor": [
+    45,
+    65
+   ]
+  }
  },
  {
   "nama": "Menara Latumenten",
@@ -28,7 +40,19 @@ window.APARTEMEN = [
   "catatan": "Studio termurah yang dekat Jakpus, gedung tua dan unit termurahnya kosongan (non-furnished).",
   "sumber": "https://jendela360.com/en/sewa-apartemen-menara-latumenten",
   "lat": -6.153,
-  "lng": 106.793
+  "lng": 106.793,
+  "gi": {
+   "mobil_km": 10.4,
+   "mobil": [
+    30,
+    55
+   ],
+   "motor_km": 10.6,
+   "motor": [
+    25,
+    35
+   ]
+  }
  },
  {
   "nama": "City Park",
@@ -43,7 +67,19 @@ window.APARTEMEN = [
   "catatan": "2BR murah (rata-rata ±2,5 jt di Travelio), tapi aksesnya ke Jakpus paling ribet. Harga 1,5 jt perlu dicek ulang.",
   "sumber": "https://www.travelio.com/en/sewa-apartemen/city-park-apartment",
   "lat": -6.139,
-  "lng": 106.733
+  "lng": 106.733,
+  "gi": {
+   "mobil_km": 17.4,
+   "mobil": [
+    50,
+    90
+   ],
+   "motor_km": 16.6,
+   "motor": [
+    40,
+    55
+   ]
+  }
  },
  {
   "nama": "Centro City",
@@ -58,7 +94,19 @@ window.APARTEMEN = [
   "catatan": "Studio murah dengan akses KRL cukup dekat, tapi unit termurahnya non-furnished.",
   "sumber": "https://jendela360.com/sewa-apartemen-centro-city-apartment",
   "lat": -6.159,
-  "lng": 106.762
+  "lng": 106.762,
+  "gi": {
+   "mobil_km": 14.0,
+   "mobil": [
+    40,
+    70
+   ],
+   "motor_km": 10.0,
+   "motor": [
+    25,
+    35
+   ]
+  }
  },
  {
   "nama": "Belmont Residence",
@@ -73,7 +121,19 @@ window.APARTEMEN = [
   "catatan": "Kompleks besar, banyak pilihan unit. Jendela360 mulai 1,84 jt; di Travelio unit furnished mulai ±3,5 jt.",
   "sumber": "https://jendela360.com/sewa-apartemen-belmont-residence",
   "lat": -6.1915,
-  "lng": 106.769
+  "lng": 106.769,
+  "gi": {
+   "mobil_km": 11.3,
+   "mobil": [
+    35,
+    60
+   ],
+   "motor_km": 7.4,
+   "motor": [
+    20,
+    30
+   ]
+  }
  },
  {
   "nama": "Menara Latumenten",
@@ -88,7 +148,19 @@ window.APARTEMEN = [
   "catatan": "2BR di bawah 3 juta dekat Jakpus, cocok kalau sewanya patungan.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-menara-latumenten",
   "lat": -6.153,
-  "lng": 106.793
+  "lng": 106.793,
+  "gi": {
+   "mobil_km": 10.4,
+   "mobil": [
+    30,
+    55
+   ],
+   "motor_km": 10.6,
+   "motor": [
+    25,
+    35
+   ]
+  }
  },
  {
   "nama": "Puri Mansion",
@@ -103,7 +175,19 @@ window.APARTEMEN = [
   "catatan": "Paling murah dan paling banyak unitnya di Puri (Travelio mencatat 78 studio); unit 21 m² termurah sering unfurnished, dan parkir/fasilitas baru bisa dipakai kalau sewa minimal 6 bulan.",
   "sumber": "https://jendela360.com/apartemen-kembangan",
   "lat": -6.188,
-  "lng": 106.7335
+  "lng": 106.7335,
+  "gi": {
+   "mobil_km": 14.0,
+   "mobil": [
+    40,
+    70
+   ],
+   "motor_km": 12.2,
+   "motor": [
+    30,
+    40
+   ]
+  }
  },
  {
   "nama": "Daan Mogot City",
@@ -118,7 +202,19 @@ window.APARTEMEN = [
   "catatan": "Murah dan ada mall-nya, tapi lokasinya di ujung barat dan jauh ke Jakpus.",
   "sumber": "https://jendela360.com/apartemen-daan-mogot/studio",
   "lat": -6.152,
-  "lng": 106.708
+  "lng": 106.708,
+  "gi": {
+   "mobil_km": 19.2,
+   "mobil": [
+    55,
+    95
+   ],
+   "motor_km": 21.3,
+   "motor": [
+    45,
+    70
+   ]
+  }
  },
  {
   "nama": "Green Park View",
@@ -133,7 +229,19 @@ window.APARTEMEN = [
   "catatan": "2BR sangat murah, tapi harga termurahnya biasanya harus bayar 12 bulan di muka.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-green-park-view-apartment",
   "lat": -6.1535,
-  "lng": 106.7215
+  "lng": 106.7215,
+  "gi": {
+   "mobil_km": 16.2,
+   "mobil": [
+    45,
+    80
+   ],
+   "motor_km": 19.1,
+   "motor": [
+    45,
+    65
+   ]
+  }
  },
  {
   "nama": "Green Palm Residence",
@@ -148,7 +256,19 @@ window.APARTEMEN = [
   "catatan": "Murah, tapi lebih jauh ke barat dari Puri Indah, jadi waktu ke Jakpus lebih lama.",
   "sumber": "https://travelio.com/en/sewa-apartemen/apartment-green-palm-residences",
   "lat": -6.17,
-  "lng": 106.72
+  "lng": 106.72,
+  "gi": {
+   "mobil_km": 18.2,
+   "mobil": [
+    50,
+    90
+   ],
+   "motor_km": 15.6,
+   "motor": [
+    35,
+    50
+   ]
+  }
  },
  {
   "nama": "Puri Park View",
@@ -163,7 +283,19 @@ window.APARTEMEN = [
   "catatan": "Salah satu studio termurah di Puri; harganya Rp2,3–2,5 jt di Jendela360 dan Rp3–3,3 jt di Travelio (furnished).",
   "sumber": "https://jendela360.com/apartemen-kembangan",
   "lat": -6.1975,
-  "lng": 106.742
+  "lng": 106.742,
+  "gi": {
+   "mobil_km": 14.1,
+   "mobil": [
+    40,
+    75
+   ],
+   "motor_km": 10.6,
+   "motor": [
+    25,
+    35
+   ]
+  }
  },
  {
   "nama": "The Boutique at Kemayoran",
@@ -178,7 +310,19 @@ window.APARTEMEN = [
   "catatan": "Rp2,42 jt itu harga 2BR dengan bayar 12 bulan di muka; harga bulanan biasa lebih tinggi.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-the-boutique-at-kemayoran",
   "lat": -6.1555,
-  "lng": 106.856
+  "lng": 106.856,
+  "gi": {
+   "mobil_km": 9.3,
+   "mobil": [
+    30,
+    50
+   ],
+   "motor_km": 7.7,
+   "motor": [
+    20,
+    30
+   ]
+  }
  },
  {
   "nama": "Centro City",
@@ -193,7 +337,19 @@ window.APARTEMEN = [
   "catatan": "1BR di bawah 3 juta, nilainya bagus untuk harganya.",
   "sumber": "https://jendela360.com/sewa-apartemen-centro-city-apartment",
   "lat": -6.159,
-  "lng": 106.762
+  "lng": 106.762,
+  "gi": {
+   "mobil_km": 14.0,
+   "mobil": [
+    40,
+    70
+   ],
+   "motor_km": 10.0,
+   "motor": [
+    25,
+    35
+   ]
+  }
  },
  {
   "nama": "City Park",
@@ -208,7 +364,19 @@ window.APARTEMEN = [
   "catatan": "Studio furnished, tapi di gedung yang sama 2BR malah bisa lebih murah.",
   "sumber": "https://www.travelio.com/en/sewa-apartemen/city-park-apartment",
   "lat": -6.139,
-  "lng": 106.733
+  "lng": 106.733,
+  "gi": {
+   "mobil_km": 17.4,
+   "mobil": [
+    50,
+    90
+   ],
+   "motor_km": 16.6,
+   "motor": [
+    40,
+    55
+   ]
+  }
  },
  {
   "nama": "Madison Park",
@@ -223,7 +391,19 @@ window.APARTEMEN = [
   "catatan": "Lokasinya premium di samping Central Park Mall, tapi unitnya kecil (15-21 m²).",
   "sumber": "https://jendela360.com/en/sewa-apartemen-madison-park",
   "lat": -6.175,
-  "lng": 106.7905
+  "lng": 106.7905,
+  "gi": {
+   "mobil_km": 9.1,
+   "mobil": [
+    30,
+    50
+   ],
+   "motor_km": 6.7,
+   "motor": [
+    20,
+    25
+   ]
+  }
  },
  {
   "nama": "Citra Living",
@@ -238,7 +418,19 @@ window.APARTEMEN = [
   "catatan": "Gedung relatif baru, tapi paling jauh dari Jakpus.",
   "sumber": "https://travelio.com/en/sewa-apartemen/apartemen-citra-living",
   "lat": -6.124,
-  "lng": 106.705
+  "lng": 106.705,
+  "gi": {
+   "mobil_km": 22.1,
+   "mobil": [
+    60,
+    110
+   ],
+   "motor_km": 20.9,
+   "motor": [
+    45,
+    70
+   ]
+  }
  },
  {
   "nama": "Season City",
@@ -253,7 +445,19 @@ window.APARTEMEN = [
   "catatan": "Langsung di atas mall dan dekat banyak KRL, tapi sekitarnya rawan macet dan banjir.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-season-city-apartment",
   "lat": -6.154,
-  "lng": 106.796
+  "lng": 106.796,
+  "gi": {
+   "mobil_km": 9.8,
+   "mobil": [
+    30,
+    55
+   ],
+   "motor_km": 6.8,
+   "motor": [
+    20,
+    25
+   ]
+  }
  },
  {
   "nama": "Puri Park View",
@@ -268,7 +472,19 @@ window.APARTEMEN = [
   "catatan": "2BR paling murah yang ketemu, tapi luasnya cuma 32–35 m² (2 kamar kecil).",
   "sumber": "https://jendela360.com/apartemen-kembangan",
   "lat": -6.1975,
-  "lng": 106.742
+  "lng": 106.742,
+  "gi": {
+   "mobil_km": 14.1,
+   "mobil": [
+    40,
+    75
+   ],
+   "motor_km": 10.6,
+   "motor": [
+    25,
+    35
+   ]
+  }
  },
  {
   "nama": "Graha Cempaka Mas",
@@ -283,7 +499,19 @@ window.APARTEMEN = [
   "catatan": "2BR luas (72-74 m²) dengan harga termurah di Jakpus, tapi gedungnya tua dan jauh dari KRL/MRT.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-graha-cempaka-apartment",
   "lat": -6.1665,
-  "lng": 106.8735
+  "lng": 106.8735,
+  "gi": {
+   "mobil_km": 12.7,
+   "mobil": [
+    35,
+    65
+   ],
+   "motor_km": 7.9,
+   "motor": [
+    20,
+    30
+   ]
+  }
  },
  {
   "nama": "Belmont Residence",
@@ -298,7 +526,19 @@ window.APARTEMEN = [
   "catatan": "1BR harga menengah, tapi hanya ada akses bus (tidak ada KRL dekat). 2BR furnished ±5–6 jt.",
   "sumber": "https://jendela360.com/sewa-apartemen-belmont-residence",
   "lat": -6.1915,
-  "lng": 106.769
+  "lng": 106.769,
+  "gi": {
+   "mobil_km": 11.3,
+   "mobil": [
+    35,
+    60
+   ],
+   "motor_km": 7.4,
+   "motor": [
+    20,
+    30
+   ]
+  }
  },
  {
   "nama": "Puri Kemayoran",
@@ -313,7 +553,19 @@ window.APARTEMEN = [
   "catatan": "Studio 42 m² (lega) termurah yang ditemukan; unit tersedia sedikit.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-puri-kemayoran-apartment",
   "lat": -6.158,
-  "lng": 106.847
+  "lng": 106.847,
+  "gi": {
+   "mobil_km": 7.8,
+   "mobil": [
+    25,
+    45
+   ],
+   "motor_km": 6.8,
+   "motor": [
+    20,
+    25
+   ]
+  }
  },
  {
   "nama": "Puri Kemayoran",
@@ -328,7 +580,19 @@ window.APARTEMEN = [
   "catatan": "1BR 50 m² sekitar Rp3 juta, lega untuk harganya, tapi gedung lama dan semi-furnished.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-puri-kemayoran-apartment",
   "lat": -6.158,
-  "lng": 106.847
+  "lng": 106.847,
+  "gi": {
+   "mobil_km": 7.8,
+   "mobil": [
+    25,
+    45
+   ],
+   "motor_km": 6.8,
+   "motor": [
+    20,
+    25
+   ]
+  }
  },
  {
   "nama": "Mediterania Garden Residence 1",
@@ -343,7 +607,19 @@ window.APARTEMEN = [
   "catatan": "2BR semi-furnished di bawah 3 juta di Tanjung Duren, murah untuk lokasinya; batas atas estimasi.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-mediterania-garden-residence-1",
   "lat": -6.1755,
-  "lng": 106.789
+  "lng": 106.789,
+  "gi": {
+   "mobil_km": 9.1,
+   "mobil": [
+    30,
+    50
+   ],
+   "motor_km": 6.7,
+   "motor": [
+    20,
+    25
+   ]
+  }
  },
  {
   "nama": "Mediterania Palace Kemayoran",
@@ -358,7 +634,19 @@ window.APARTEMEN = [
   "catatan": "2BR kompak (33-40 m²) mulai Rp2,95 jt untuk unit semi; ada juga 1BR Rp3,6-4,15 jt.",
   "sumber": "https://jendela360.com/sewa-apartemen-mediterania-palace-kemayoran",
   "lat": -6.1545,
-  "lng": 106.852
+  "lng": 106.852,
+  "gi": {
+   "mobil_km": 9.8,
+   "mobil": [
+    30,
+    55
+   ],
+   "motor_km": 8.1,
+   "motor": [
+    20,
+    30
+   ]
+  }
  },
  {
   "nama": "Salemba Residence",
@@ -373,7 +661,19 @@ window.APARTEMEN = [
   "catatan": "Akses KRL terbaik di kelas murah (stasiun hampir di depan gedung); unit semi Rp2,95 jt, furnished Rp3,5 jt.",
   "sumber": "https://jendela360.com/sewa-apartemen-salemba-residence",
   "lat": -6.1935,
-  "lng": 106.855
+  "lng": 106.855,
+  "gi": {
+   "mobil_km": 7.2,
+   "mobil": [
+    25,
+    40
+   ],
+   "motor_km": 5.4,
+   "motor": [
+    15,
+    20
+   ]
+  }
  },
  {
   "nama": "Puri Mansion",
@@ -388,7 +688,19 @@ window.APARTEMEN = [
   "catatan": "1BR 37 m² mulai sekitar Rp3 jt; rata-rata di Travelio ±Rp5,3 jt (furnished).",
   "sumber": "https://jendela360.com/apartemen-puri-indah/bulanan",
   "lat": -6.188,
-  "lng": 106.7335
+  "lng": 106.7335,
+  "gi": {
+   "mobil_km": 14.0,
+   "mobil": [
+    40,
+    70
+   ],
+   "motor_km": 12.2,
+   "motor": [
+    30,
+    40
+   ]
+  }
  },
  {
   "nama": "Mediterania Boulevard Kemayoran",
@@ -403,7 +715,19 @@ window.APARTEMEN = [
   "catatan": "Rp3 jt untuk unit kosong; unit furnished sekitar Rp5,1 jt. Tidak ada studio/1BR.",
   "sumber": "https://jendela360.com/sewa-apartemen-mediterania-boulevard-kemayoran",
   "lat": -6.153,
-  "lng": 106.851
+  "lng": 106.851,
+  "gi": {
+   "mobil_km": 9.1,
+   "mobil": [
+    30,
+    50
+   ],
+   "motor_km": 7.7,
+   "motor": [
+    20,
+    30
+   ]
+  }
  },
  {
   "nama": "Westmark",
@@ -418,7 +742,19 @@ window.APARTEMEN = [
   "catatan": "Gedung lebih baru di Tanjung Duren; Travelio ±4,4 juta, Jendela360 lebih murah.",
   "sumber": "https://jendela360.com/sewa-apartemen-westmark-apartment/bulanan",
   "lat": -6.176,
-  "lng": 106.792
+  "lng": 106.792,
+  "gi": {
+   "mobil_km": 9.2,
+   "mobil": [
+    30,
+    50
+   ],
+   "motor_km": 6.2,
+   "motor": [
+    15,
+    25
+   ]
+  }
  },
  {
   "nama": "Puri Orchard",
@@ -433,7 +769,19 @@ window.APARTEMEN = [
   "catatan": "Kompleks besar dekat KRL Rawa Buaya; studio kebanyakan furnished (yang termurah Rp3,1 jt unfurnished); FAQ Travelio bilang mulai Rp2,5 jt.",
   "sumber": "https://www.travelio.com/En/sewa-apartemen/puri-orchard-apartment",
   "lat": -6.172,
-  "lng": 106.732
+  "lng": 106.732,
+  "gi": {
+   "mobil_km": 15.9,
+   "mobil": [
+    45,
+    80
+   ],
+   "motor_km": 13.3,
+   "motor": [
+    30,
+    45
+   ]
+  }
  },
  {
   "nama": "Season City",
@@ -448,7 +796,19 @@ window.APARTEMEN = [
   "catatan": "2BR luas 45 m² dengan harga murah, tapi unit termurahnya kosongan.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-season-city-apartment",
   "lat": -6.154,
-  "lng": 106.796
+  "lng": 106.796,
+  "gi": {
+   "mobil_km": 9.8,
+   "mobil": [
+    30,
+    55
+   ],
+   "motor_km": 6.8,
+   "motor": [
+    20,
+    25
+   ]
+  }
  },
  {
   "nama": "Mediterania Gajah Mada",
@@ -463,7 +823,19 @@ window.APARTEMEN = [
   "catatan": "Paling dekat ke Jakpus di harga ini, 1BR furnished; gedungnya agak tua.",
   "sumber": "https://jendela360.com/sewa-apartemen-mediterania-gajah-mada-apartment",
   "lat": -6.152,
-  "lng": 106.816
+  "lng": 106.816,
+  "gi": {
+   "mobil_km": 7.4,
+   "mobil": [
+    25,
+    40
+   ],
+   "motor_km": 5.4,
+   "motor": [
+    15,
+    20
+   ]
+  }
  },
  {
   "nama": "Mediterania Garden Residence 2",
@@ -478,7 +850,19 @@ window.APARTEMEN = [
   "catatan": "Banyak unit tersedia dan ramai fasilitas sekitarnya; di Travelio mulai 5,5 juta.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-mediterania-garden-residence-2",
   "lat": -6.1765,
-  "lng": 106.7885
+  "lng": 106.7885,
+  "gi": {
+   "mobil_km": 9.3,
+   "mobil": [
+    30,
+    50
+   ],
+   "motor_km": 6.6,
+   "motor": [
+    20,
+    25
+   ]
+  }
  },
  {
   "nama": "Green Central City",
@@ -493,7 +877,19 @@ window.APARTEMEN = [
   "catatan": "1BR luas (41 m²) dan sangat dekat Jakpus; Travelio mulai 4,9 juta.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-green-central-city-apartment",
   "lat": -6.147,
-  "lng": 106.815
+  "lng": 106.815,
+  "gi": {
+   "mobil_km": 6.9,
+   "mobil": [
+    25,
+    40
+   ],
+   "motor_km": 6.1,
+   "motor": [
+    15,
+    25
+   ]
+  }
  },
  {
   "nama": "The Boutique at Kemayoran",
@@ -508,7 +904,19 @@ window.APARTEMEN = [
   "catatan": "Studio/1BR 30 m² furnished mulai Rp3,5 jt (Rumah123); batas atas estimasi.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-the-boutique-at-kemayoran",
   "lat": -6.1555,
-  "lng": 106.856
+  "lng": 106.856,
+  "gi": {
+   "mobil_km": 9.3,
+   "mobil": [
+    30,
+    50
+   ],
+   "motor_km": 7.7,
+   "motor": [
+    20,
+    30
+   ]
+  }
  },
  {
   "nama": "Menteng Square",
@@ -523,7 +931,19 @@ window.APARTEMEN = [
   "catatan": "2BR furnished 33 m² Rp3,5 jt, bagus untuk lokasi Salemba, tapi kamarnya kecil.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-menteng-square-apartment",
   "lat": -6.1975,
-  "lng": 106.856
+  "lng": 106.856,
+  "gi": {
+   "mobil_km": 8.0,
+   "mobil": [
+    25,
+    45
+   ],
+   "motor_km": 5.0,
+   "motor": [
+    15,
+    20
+   ]
+  }
  },
  {
   "nama": "Green Pramuka City",
@@ -538,7 +958,19 @@ window.APARTEMEN = [
   "catatan": "Paling banyak pilihan unit furnished, tapi studio cuma 21 m² dan penghuninya sangat padat.",
   "sumber": "https://www.rumah123.com/sewa/jakarta-pusat/under-5-million/apartment/",
   "lat": -6.183,
-  "lng": 106.869
+  "lng": 106.869,
+  "gi": {
+   "mobil_km": 10.1,
+   "mobil": [
+    30,
+    55
+   ],
+   "motor_km": 7.0,
+   "motor": [
+    20,
+    25
+   ]
+  }
  },
  {
   "nama": "West Vista / The Crest West Vista",
@@ -553,7 +985,19 @@ window.APARTEMEN = [
   "catatan": "Studio lebih lega (30–33 m²); sewa tahunan setara ±Rp2,9 jt/bulan (Jendela360).",
   "sumber": "https://travelio.com/En/sewa-apartemen/west-vista-apartment",
   "lat": -6.1745,
-  "lng": 106.733
+  "lng": 106.733,
+  "gi": {
+   "mobil_km": 16.1,
+   "mobil": [
+    45,
+    80
+   ],
+   "motor_km": 13.0,
+   "motor": [
+    30,
+    45
+   ]
+  }
  },
  {
   "nama": "Metro Park Residence",
@@ -568,7 +1012,19 @@ window.APARTEMEN = [
   "catatan": "Di sisi timur Puri, jadi paling dekat ke Jakpus di daftar ini; harganya sedikit lebih mahal dari Puri Mansion.",
   "sumber": "https://jendela360.com/apartemen-kedoya/bulanan",
   "lat": -6.183,
-  "lng": 106.76
+  "lng": 106.76,
+  "gi": {
+   "mobil_km": 11.6,
+   "mobil": [
+    35,
+    60
+   ],
+   "motor_km": 9.0,
+   "motor": [
+    20,
+    30
+   ]
+  }
  },
  {
   "nama": "Taman Anggrek Residence",
@@ -583,7 +1039,19 @@ window.APARTEMEN = [
   "catatan": "Gedung bagus dan nyambung ke mall, tapi harga termurah harus bayar 12 bulan di muka, plus IPL Rp25 rb/m².",
   "sumber": "https://jendela360.com/en/sewa-apartemen-taman-anggrek-residence",
   "lat": -6.179,
-  "lng": 106.7915
+  "lng": 106.7915,
+  "gi": {
+   "mobil_km": 9.3,
+   "mobil": [
+    30,
+    50
+   ],
+   "motor_km": 5.9,
+   "motor": [
+    15,
+    25
+   ]
+  }
  },
  {
   "nama": "Menteng Square",
@@ -598,7 +1066,19 @@ window.APARTEMEN = [
   "catatan": "Studio 30-33 m², furnished mulai Rp3,82 jt; dekat kampus UI Salemba.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-menteng-square-apartment",
   "lat": -6.1975,
-  "lng": 106.856
+  "lng": 106.856,
+  "gi": {
+   "mobil_km": 8.0,
+   "mobil": [
+    25,
+    45
+   ],
+   "motor_km": 5.0,
+   "motor": [
+    15,
+    20
+   ]
+  }
  },
  {
   "nama": "Green Pramuka City",
@@ -613,7 +1093,19 @@ window.APARTEMEN = [
   "catatan": "2BR furnished 33 m²; kamar kedua sangat kecil, cocok berdua.",
   "sumber": "https://www.rumah123.com/sewa/jakarta-pusat/under-5-million/apartment/",
   "lat": -6.183,
-  "lng": 106.869
+  "lng": 106.869,
+  "gi": {
+   "mobil_km": 10.1,
+   "mobil": [
+    30,
+    55
+   ],
+   "motor_km": 7.0,
+   "motor": [
+    20,
+    25
+   ]
+  }
  },
  {
   "nama": "Ciputra International",
@@ -628,7 +1120,19 @@ window.APARTEMEN = [
   "catatan": "Gedung baru di superblok Tokopedia Tower, semua unit full furnished, harga di atas rata-rata.",
   "sumber": "https://www.travelio.com/en/sewa-apartemen/ciputra-international",
   "lat": -6.175,
-  "lng": 106.736
+  "lng": 106.736,
+  "gi": {
+   "mobil_km": 16.7,
+   "mobil": [
+    45,
+    85
+   ],
+   "motor_km": 12.5,
+   "motor": [
+    30,
+    45
+   ]
+  }
  },
  {
   "nama": "Grand Palace Kemayoran",
@@ -643,7 +1147,19 @@ window.APARTEMEN = [
   "catatan": "Studio 29-39 m² furnished; sebagian unit dikelola seperti kamar hotel.",
   "sumber": "https://www.travelio.com/en/sewa-apartemen/grand-palace-kemayoran",
   "lat": -6.161,
-  "lng": 106.845
+  "lng": 106.845,
+  "gi": {
+   "mobil_km": 7.2,
+   "mobil": [
+    25,
+    40
+   ],
+   "motor_km": 7.0,
+   "motor": [
+    20,
+    25
+   ]
+  }
  },
  {
   "nama": "Puri Mansion",
@@ -658,7 +1174,19 @@ window.APARTEMEN = [
   "catatan": "2BR luas (49–63 m²) dengan harga masuk akal; Rp4,1 jt itu angka termurah di FAQ Travelio, rata-ratanya ±Rp7 jt.",
   "sumber": "https://www.travelio.com/en/sewa-apartemen/puri-mansion-apartment",
   "lat": -6.188,
-  "lng": 106.7335
+  "lng": 106.7335,
+  "gi": {
+   "mobil_km": 14.0,
+   "mobil": [
+    40,
+    70
+   ],
+   "motor_km": 12.2,
+   "motor": [
+    30,
+    40
+   ]
+  }
  },
  {
   "nama": "Ciputra International",
@@ -673,7 +1201,19 @@ window.APARTEMEN = [
   "catatan": "1BR 43–45 m² furnished; rata-ratanya cukup tinggi (±Rp6,9 jt).",
   "sumber": "https://www.travelio.com/en/sewa-apartemen/ciputra-international",
   "lat": -6.175,
-  "lng": 106.736
+  "lng": 106.736,
+  "gi": {
+   "mobil_km": 16.7,
+   "mobil": [
+    45,
+    85
+   ],
+   "motor_km": 12.5,
+   "motor": [
+    30,
+    45
+   ]
+  }
  },
  {
   "nama": "Puri Orchard",
@@ -688,7 +1228,19 @@ window.APARTEMEN = [
   "catatan": "1BR furnished dengan harga stabil, rata-rata ±Rp4,5 jt.",
   "sumber": "https://www.travelio.com/En/sewa-apartemen/puri-orchard-apartment",
   "lat": -6.172,
-  "lng": 106.732
+  "lng": 106.732,
+  "gi": {
+   "mobil_km": 15.9,
+   "mobil": [
+    45,
+    80
+   ],
+   "motor_km": 13.3,
+   "motor": [
+    30,
+    45
+   ]
+  }
  },
  {
   "nama": "Mediterania Gajah Mada",
@@ -703,7 +1255,19 @@ window.APARTEMEN = [
   "catatan": "2BR paling dekat Jakpus di bawah 5 juta.",
   "sumber": "https://jendela360.com/sewa-apartemen-mediterania-gajah-mada-apartment",
   "lat": -6.152,
-  "lng": 106.816
+  "lng": 106.816,
+  "gi": {
+   "mobil_km": 7.4,
+   "mobil": [
+    25,
+    40
+   ],
+   "motor_km": 5.4,
+   "motor": [
+    15,
+    20
+   ]
+  }
  },
  {
   "nama": "Springhill Terrace Residence",
@@ -718,7 +1282,19 @@ window.APARTEMEN = [
   "catatan": "Gedung lebih baru dan rapi, studio 33-44 m²; secara administratif mungkin masuk Pademangan (Jakut).",
   "sumber": "https://jendela360.com/en/sewa-apartemen-springhill-terrace-residence",
   "lat": -6.145,
-  "lng": 106.847
+  "lng": 106.847,
+  "gi": {
+   "mobil_km": 11.2,
+   "mobil": [
+    35,
+    60
+   ],
+   "motor_km": 8.4,
+   "motor": [
+    20,
+    30
+   ]
+  }
  },
  {
   "nama": "Mediterania Garden Residence 2",
@@ -733,7 +1309,19 @@ window.APARTEMEN = [
   "catatan": "2BR furnished di lokasi strategis Tanjung Duren.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-mediterania-garden-residence-2",
   "lat": -6.1765,
-  "lng": 106.7885
+  "lng": 106.7885,
+  "gi": {
+   "mobil_km": 9.3,
+   "mobil": [
+    30,
+    50
+   ],
+   "motor_km": 6.6,
+   "motor": [
+    20,
+    25
+   ]
+  }
  },
  {
   "nama": "Metro Park Residence",
@@ -748,7 +1336,19 @@ window.APARTEMEN = [
   "catatan": "2BR 54–59 m² mulai Rp4,6 jt; pilihan bagus kalau mau dekat ke Jakpus.",
   "sumber": "https://jendela360.com/apartemen-kedoya/bulanan",
   "lat": -6.183,
-  "lng": 106.76
+  "lng": 106.76,
+  "gi": {
+   "mobil_km": 11.6,
+   "mobil": [
+    35,
+    60
+   ],
+   "motor_km": 9.0,
+   "motor": [
+    20,
+    30
+   ]
+  }
  },
  {
   "nama": "Grand Palace Kemayoran",
@@ -763,7 +1363,19 @@ window.APARTEMEN = [
   "catatan": "2BR sangat luas (91-116 m²) di bawah Rp6 jt; Rp4,63 jt itu harga bayar 12 bulan di muka.",
   "sumber": "https://jendela360.com/sewa-apartemen-grand-palace-kemayoran/GPKC004",
   "lat": -6.161,
-  "lng": 106.845
+  "lng": 106.845,
+  "gi": {
+   "mobil_km": 7.2,
+   "mobil": [
+    25,
+    40
+   ],
+   "motor_km": 7.0,
+   "motor": [
+    20,
+    25
+   ]
+  }
  },
  {
   "nama": "Salemba Residence",
@@ -778,7 +1390,19 @@ window.APARTEMEN = [
   "catatan": "2BR 48-55 m², cocok kalau butuh ruang lebih dengan akses KRL langsung.",
   "sumber": "https://jendela360.com/sewa-apartemen-salemba-residence",
   "lat": -6.1935,
-  "lng": 106.855
+  "lng": 106.855,
+  "gi": {
+   "mobil_km": 7.2,
+   "mobil": [
+    25,
+    40
+   ],
+   "motor_km": 5.4,
+   "motor": [
+    15,
+    20
+   ]
+  }
  },
  {
   "nama": "GP Plaza",
@@ -793,7 +1417,19 @@ window.APARTEMEN = [
   "catatan": "Komuter paling enak ke Jakpus/Sudirman, tapi harganya lebih mahal.",
   "sumber": "https://jendela360.com/sewa-apartemen-gp-plaza-apartment",
   "lat": -6.201,
-  "lng": 106.799
+  "lng": 106.799,
+  "gi": {
+   "mobil_km": 8.5,
+   "mobil": [
+    25,
+    45
+   ],
+   "motor_km": 3.7,
+   "motor": [
+    10,
+    15
+   ]
+  }
  },
  {
   "nama": "The Mansion Kemayoran Jasmine",
@@ -808,7 +1444,19 @@ window.APARTEMEN = [
   "catatan": "2BR 70-76 m², modern dengan fasilitas lengkap, tapi perlu kendaraan ke KRL.",
   "sumber": "https://jendela360.com/sewa-apartemen-the-mansion-kemayoran-jasmine",
   "lat": -6.144,
-  "lng": 106.849
+  "lng": 106.849,
+  "gi": {
+   "mobil_km": 10.1,
+   "mobil": [
+    30,
+    55
+   ],
+   "motor_km": 8.7,
+   "motor": [
+    20,
+    30
+   ]
+  }
  },
  {
   "nama": "Royal Mediterania Garden Residence",
@@ -823,7 +1471,19 @@ window.APARTEMEN = [
   "catatan": "Kalau sewa tahunan bisa ±45-53 juta/tahun (±4 juta/bulan); batas atas estimasi.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-royal-mediterania-garden-residence",
   "lat": -6.1765,
-  "lng": 106.7905
+  "lng": 106.7905,
+  "gi": {
+   "mobil_km": 9.3,
+   "mobil": [
+    30,
+    50
+   ],
+   "motor_km": 6.6,
+   "motor": [
+    20,
+    25
+   ]
+  }
  },
  {
   "nama": "Green Central City",
@@ -838,7 +1498,19 @@ window.APARTEMEN = [
   "catatan": "2BR luas 60 m² dekat Jakpus, cocok untuk sewa patungan.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-green-central-city-apartment",
   "lat": -6.147,
-  "lng": 106.815
+  "lng": 106.815,
+  "gi": {
+   "mobil_km": 6.9,
+   "mobil": [
+    25,
+    40
+   ],
+   "motor_km": 6.1,
+   "motor": [
+    15,
+    25
+   ]
+  }
  },
  {
   "nama": "Puri Garden Apartment",
@@ -853,7 +1525,19 @@ window.APARTEMEN = [
   "catatan": "2BR 56 m² dekat Puri Indah Mall; di Rumah123 sewa tahunan setara ±Rp3,75–5,2 jt/bulan plus IPL ±Rp810 rb.",
   "sumber": "https://jendela360.com/sewa-apartemen-puri-garden-apartment",
   "lat": -6.188,
-  "lng": 106.745
+  "lng": 106.745,
+  "gi": {
+   "mobil_km": 13.6,
+   "mobil": [
+    40,
+    70
+   ],
+   "motor_km": 10.4,
+   "motor": [
+    25,
+    35
+   ]
+  }
  },
  {
   "nama": "Cosmo Terrace (Thamrin City)",
@@ -868,7 +1552,19 @@ window.APARTEMEN = [
   "catatan": "Lokasi premium dekat Thamrin/Sudirman, studio furnished mulai Rp5,42 jt.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-cosmo-terrace-jakarta-residence-thamrin-city",
   "lat": -6.196,
-  "lng": 106.8175
+  "lng": 106.8175,
+  "gi": {
+   "mobil_km": 0.7,
+   "mobil": [
+    5,
+    10
+   ],
+   "motor_km": 0.6,
+   "motor": [
+    5,
+    5
+   ]
+  }
  },
  {
   "nama": "Cosmo Terrace (Thamrin City)",
@@ -883,7 +1579,19 @@ window.APARTEMEN = [
   "catatan": "1BR 38-55 m²; unit furnished sekitar Rp7 jt.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-cosmo-terrace-jakarta-residence-thamrin-city",
   "lat": -6.196,
-  "lng": 106.8175
+  "lng": 106.8175,
+  "gi": {
+   "mobil_km": 0.7,
+   "mobil": [
+    5,
+    10
+   ],
+   "motor_km": 0.6,
+   "motor": [
+    5,
+    5
+   ]
+  }
  },
  {
   "nama": "Menteng Park",
@@ -898,7 +1606,19 @@ window.APARTEMEN = [
   "catatan": "Gedung baru, KRL bisa jalan kaki, tapi studio kecil dan rata-rata ±Rp8,1 jt.",
   "sumber": "https://travelio.com/en/sewa-apartemen/menteng-park/studio/bulanan",
   "lat": -6.194,
-  "lng": 106.839
+  "lng": 106.839,
+  "gi": {
+   "mobil_km": 3.3,
+   "mobil": [
+    15,
+    25
+   ],
+   "motor_km": 2.9,
+   "motor": [
+    10,
+    15
+   ]
+  }
  },
  {
   "nama": "Sudirman Park",
@@ -913,7 +1633,19 @@ window.APARTEMEN = [
   "catatan": "Paling dekat ke Sudirman/Dukuh Atas, 1BR 31 m² furnished; unit tersedia sedikit.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-sudirman-park-apartment",
   "lat": -6.2075,
-  "lng": 106.8165
+  "lng": 106.8165,
+  "gi": {
+   "mobil_km": 3.6,
+   "mobil": [
+    15,
+    25
+   ],
+   "motor_km": 2.3,
+   "motor": [
+    10,
+    10
+   ]
+  }
  },
  {
   "nama": "CitraLake Suites",
@@ -928,7 +1660,19 @@ window.APARTEMEN = [
   "catatan": "Unit luas dan bagus, tapi mahal untuk lokasi sejauh ini.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-citralake-suites",
   "lat": -6.13,
-  "lng": 106.718
+  "lng": 106.718,
+  "gi": {
+   "mobil_km": 20.5,
+   "mobil": [
+    55,
+    100
+   ],
+   "motor_km": 18.8,
+   "motor": [
+    40,
+    60
+   ]
+  }
  },
  {
   "nama": "Thamrin Executive Residence",
@@ -943,7 +1687,19 @@ window.APARTEMEN = [
   "catatan": "Studio 28-40 m² di jantung Thamrin; Rumah123 juga punya studio furnished ±Rp6 jt.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-thamrin-executive-residence",
   "lat": -6.194,
-  "lng": 106.818
+  "lng": 106.818,
+  "gi": {
+   "mobil_km": 0.7,
+   "mobil": [
+    5,
+    10
+   ],
+   "motor_km": 0.4,
+   "motor": [
+    5,
+    5
+   ]
+  }
  },
  {
   "nama": "Sudirman Park",
@@ -958,7 +1714,19 @@ window.APARTEMEN = [
   "catatan": "2BR 48-53 m², harga menengah untuk lokasi CBD; gedung buatan 2008.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-sudirman-park-apartment",
   "lat": -6.2075,
-  "lng": 106.8165
+  "lng": 106.8165,
+  "gi": {
+   "mobil_km": 3.6,
+   "mobil": [
+    15,
+    25
+   ],
+   "motor_km": 2.3,
+   "motor": [
+    10,
+    10
+   ]
+  }
  },
  {
   "nama": "AKR Gallery West Residence",
@@ -973,7 +1741,19 @@ window.APARTEMEN = [
   "catatan": "Kelas menengah ke atas di Jl Panjang, akses TJ paling gampang di daftar ini; 2BR-nya Rp7,35–9 jt.",
   "sumber": "https://jendela360.com/apartemen-kedoya/bulanan",
   "lat": -6.18,
-  "lng": 106.765
+  "lng": 106.765,
+  "gi": {
+   "mobil_km": 11.4,
+   "mobil": [
+    35,
+    60
+   ],
+   "motor_km": 8.2,
+   "motor": [
+    20,
+    30
+   ]
+  }
  },
  {
   "nama": "St. Moritz Puri (The Royal Residences)",
@@ -988,7 +1768,19 @@ window.APARTEMEN = [
   "catatan": "Gedung premium yang terhubung ke mal; tidak ada studio/1BR yang disewakan bulanan, 2BR rata-rata ±Rp12 jt.",
   "sumber": "https://www.travelio.com/en/sewa-apartemen/st-moritz-puri",
   "lat": -6.188,
-  "lng": 106.738
+  "lng": 106.738,
+  "gi": {
+   "mobil_km": 13.3,
+   "mobil": [
+    40,
+    70
+   ],
+   "motor_km": 11.6,
+   "motor": [
+    30,
+    40
+   ]
+  }
  },
  {
   "nama": "Thamrin Residence",
@@ -1003,7 +1795,19 @@ window.APARTEMEN = [
   "catatan": "Kelas menengah dengan fasilitas lengkap; tidak ada studio di listing.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-thamrin-residence-apartment",
   "lat": -6.1925,
-  "lng": 106.8195
+  "lng": 106.8195,
+  "gi": {
+   "mobil_km": 1.1,
+   "mobil": [
+    10,
+    15
+   ],
+   "motor_km": 0.5,
+   "motor": [
+    5,
+    5
+   ]
+  }
  },
  {
   "nama": "Slipi Apartment",
@@ -1018,7 +1822,19 @@ window.APARTEMEN = [
   "catatan": "Lokasinya top untuk ke Jakpus, tapi masuk kelas menengah ke atas.",
   "sumber": "https://www.travelio.com/en/sewa-apartemen/apartment-slipi",
   "lat": -6.192,
-  "lng": 106.7975
+  "lng": 106.7975,
+  "gi": {
+   "mobil_km": 6.0,
+   "mobil": [
+    20,
+    35
+   ],
+   "motor_km": 3.5,
+   "motor": [
+    10,
+    15
+   ]
+  }
  },
  {
   "nama": "Maqna Residence",
@@ -1033,7 +1849,19 @@ window.APARTEMEN = [
   "catatan": "Gedung baru kelas atas, di Travelio hanya ada 2BR bulanan; terlalu mahal untuk opsi hemat.",
   "sumber": "https://travelio.com/en/sewa-apartemen/maqna-residence",
   "lat": -6.1955,
-  "lng": 106.75
+  "lng": 106.75,
+  "gi": {
+   "mobil_km": 13.3,
+   "mobil": [
+    40,
+    70
+   ],
+   "motor_km": 9.5,
+   "motor": [
+    25,
+    35
+   ]
+  }
  },
  {
   "nama": "Thamrin Residence",
@@ -1048,6 +1876,18 @@ window.APARTEMEN = [
   "catatan": "2BR 65-86 m², batas atas kelas menengah di area Thamrin.",
   "sumber": "https://jendela360.com/en/sewa-apartemen-thamrin-residence-apartment",
   "lat": -6.1925,
-  "lng": 106.8195
+  "lng": 106.8195,
+  "gi": {
+   "mobil_km": 1.1,
+   "mobil": [
+    10,
+    15
+   ],
+   "motor_km": 0.5,
+   "motor": [
+    5,
+    5
+   ]
+  }
  }
 ];
