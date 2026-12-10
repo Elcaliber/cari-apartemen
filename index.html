@@ -55,12 +55,14 @@
   footer{color:var(--muted);font-size:12px;margin-top:20px}
   @media (max-width:600px){ h1{font-size:21px} #map{height:280px} .sep{display:none} }
 .gi{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;background:#f1f5f9;border-radius:8px;padding:6px 8px;margin:6px 0;font-size:13px}.gi b{width:100%;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:#475569}.gi small{color:#64748b}
+.kat{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.chip.big{font-size:15px;padding:9px 16px}
 </style>
 </head>
 <body>
 <header>
-  <h1>🏢 Cari Apartemen Sewa</h1>
+  <h1 id="title">🏢 Cari Apartemen Sewa</h1>
   <p class="sub">Jakarta Pusat · Jakarta Barat · Puri — diurutkan dari yang paling murah. Harga = sewa per bulan.</p>
+  <nav class="kat" id="katTabs"></nav>
 </header>
 <main>
   <section class="stats" id="stats"></section>
@@ -93,6 +95,7 @@
       <li>Tanyakan: sudah termasuk IPL/service charge? Listrik token atau pascabayar? Deposit berapa bulan? Minimal sewa 6 atau 12 bulan?</li>
       <li>Coba jalan dari apartemen ke kantor di jam berangkat (07.00–08.00) — macet Jakbar/Puri ke Jakpus bisa beda jauh dari Google Maps siang hari.</li>
       <li>Waktu ke Grand Indonesia = perkiraan dari jarak rute jalan (OpenStreetMap). Angka kecil = jalan lancar, angka besar = jam sibuk (07.00–09.00 &amp; 17.00–19.00). Motor dihitung tanpa tol. Mobil kena ganjil-genap di Thamrin (06.00–10.00 &amp; 16.00–21.00).</li>
+      <li><b>Kos:</b> semua sudah KM dalam + AC, khusus Putri atau Campur (tanpa Putra). Status kamar kosong cepat berubah, jadi chat pemilik dulu. Tanyakan: listrik token atau sudah termasuk, deposit, jam malam, boleh tamu atau tidak. Harga Rukita di sini = tipe kamar termurah yang KM dalam (bukan harga "mulai dari" di iklan).</li>
       <li>Tekan ★ untuk simpan shortlist (tersimpan di browser masing-masing).</li>
     </ul>
   </section>
@@ -107,7 +110,9 @@ const AREAS = [
   {key:"Jakarta Barat", label:"Jakbar", cls:"t-barat", color:"#1d4ed8"},
   {key:"Puri", label:"Puri", cls:"t-puri", color:"#7c3aed"},
 ];
-const TIPES = ["Studio","1BR","2BR","3BR"];
+const KATS = [{key:"Apartemen",label:"🏢 Apartemen",title:"🏢 Cari Apartemen Sewa"},{key:"Kos",label:"🛏️ Kos (KM dalam + AC)",title:"🛏️ Cari Kos — KM dalam + AC"}];
+const TIPES_BY = {Apartemen:["Studio","1BR","2BR","3BR"], Kos:["Putri","Campur"]};
+const TIPES = [...TIPES_BY.Apartemen, ...TIPES_BY.Kos];
 const rg = x => x[0]===x[1] ? `±${x[0]} mnt` : `${x[0]}–${x[1]} mnt`;
 const MONAS = [-6.1754, 106.8272]; // titik tengah Jakpus sebagai patokan jarak
 const rp = n => "Rp " + Math.round(n).toLocaleString("id-ID");
@@ -115,20 +120,27 @@ const jt = n => (n/1e6).toLocaleString("id-ID",{maximumFractionDigits:1}) + " jt
 const km = (a,b) => { const R=6371,t=x=>x*Math.PI/180; const dLa=t(b[0]-a[0]),dLo=t(b[1]-a[1]);
   const h=Math.sin(dLa/2)**2+Math.cos(t(a[0]))*Math.cos(t(b[0]))*Math.sin(dLo/2)**2; return 2*R*Math.asin(Math.sqrt(h)); };
 
-const data = (window.APARTEMEN || []).map((d,i)=>({...d, id:i,
+const data = [...(window.APARTEMEN || []), ...(window.KOS || [])].map((d,i)=>({kategori:"Apartemen", ...d, id:i,
   jarak: (d.lat && d.lng) ? km(MONAS,[d.lat,d.lng]) : null}));
 const favKey = "apt-fav-v1";
 let favs = new Set(JSON.parse(localStorage.getItem(favKey) || "[]"));
-const state = {areas:new Set(AREAS.map(a=>a.key)), tipes:new Set(TIPES), budget:0, sort:"min", q:"", favOnly:false};
+const katFromHash = decodeURIComponent(location.hash.slice(1)).toLowerCase()==="kos" ? "Kos" : "Apartemen";
+const state = {kat:katFromHash, areas:new Set(AREAS.map(a=>a.key)), tipes:new Set(TIPES), budget:0, sort:"min", q:"", favOnly:false};
+const inKat = () => data.filter(d=>d.kategori===state.kat);
 
-const maxPrice = Math.max(...data.map(d=>d.harga_min), 5e6);
 const budgetEl = document.getElementById("budget");
-budgetEl.max = Math.ceil(maxPrice/1e6)*1e6; budgetEl.value = budgetEl.max; state.budget = +budgetEl.value;
+function resetBudget(){ const mx=Math.max(...inKat().map(d=>d.harga_min), 3e6);
+  budgetEl.min = state.kat==="Kos" ? 500000 : 1000000; budgetEl.step = state.kat==="Kos" ? 100000 : 500000;
+  budgetEl.max = Math.ceil(mx/1e6)*1e6; budgetEl.value = budgetEl.max; state.budget = +budgetEl.value; }
 
 function chip(parent, label, on, fn){ const b=document.createElement("button"); b.className="chip"; b.textContent=label;
   b.setAttribute("aria-pressed", on); b.onclick=()=>{ fn(); b.setAttribute("aria-pressed", b.getAttribute("aria-pressed")!=="true"); render(); }; parent.appendChild(b); }
 AREAS.forEach(a=>chip(areaChips, a.label, true, ()=> state.areas.has(a.key)?state.areas.delete(a.key):state.areas.add(a.key)));
-TIPES.filter(t=>data.some(d=>d.tipe===t)).forEach(t=>chip(tipeChips, t, true, ()=> state.tipes.has(t)?state.tipes.delete(t):state.tipes.add(t)));
+function buildTipeChips(){ tipeChips.innerHTML=""; TIPES_BY[state.kat].filter(t=>inKat().some(d=>d.tipe===t)).forEach(t=>chip(tipeChips, t, state.tipes.has(t), ()=> state.tipes.has(t)?state.tipes.delete(t):state.tipes.add(t))); }
+function setKat(k){ state.kat=k; history.replaceState(null,"", k==="Kos"?"#kos":location.pathname);
+  title.textContent = KATS.find(x=>x.key===k).title; document.title = KATS.find(x=>x.key===k).title.replace(/^\S+ /,"")+" — Jakpus · Jakbar · Puri";
+  [...katTabs.children].forEach(b=>b.setAttribute("aria-pressed", b.dataset.k===k)); buildTipeChips(); resetBudget(); renderStats(); render(); }
+KATS.forEach(k=>{ const b=document.createElement("button"); b.className="chip big"; b.dataset.k=k.key; b.textContent=k.label+` (${data.filter(d=>d.kategori===k.key).length})`; b.onclick=()=>setKat(k.key); katTabs.appendChild(b); });
 budgetEl.oninput = e => { state.budget=+e.target.value; render(); };
 sort.onchange = e => { state.sort=e.target.value; render(); };
 q.oninput = e => { state.q=e.target.value.toLowerCase(); render(); };
@@ -141,7 +153,7 @@ L.marker([-6.1951,106.8209],{title:"Grand Indonesia"}).addTo(map).bindPopup("<b>
 const layer = L.layerGroup().addTo(map);
 
 function filtered(){
-  let r = data.filter(d => state.areas.has(d.area) && state.tipes.has(d.tipe) && d.harga_min <= state.budget
+  let r = inKat().filter(d => state.areas.has(d.area) && state.tipes.has(d.tipe) && d.harga_min <= state.budget
     && (!state.favOnly || favs.has(d.nama+"|"+d.tipe))
     && (!state.q || (d.nama+" "+d.kecamatan+" "+d.area+" "+(d.catatan||"")).toLowerCase().includes(state.q)));
   const s = state.sort;
@@ -152,8 +164,8 @@ function filtered(){
 function renderStats(){
   const el = document.getElementById("stats"); el.innerHTML="";
   const box=(k,v)=>{ const d=document.createElement("div"); d.className="stat"; d.innerHTML=`<div class="k">${k}</div><div class="v">${v}</div>`; el.appendChild(d); };
-  box("Total pilihan", data.length + " <small>unit tipe</small>");
-  AREAS.forEach(a=>{ const xs=data.filter(d=>d.area===a.key); if(!xs.length) return;
+  const D=inKat(); box("Total pilihan", D.length + ` <small>${state.kat==="Kos"?"kamar kos":"unit tipe"}</small>`);
+  AREAS.forEach(a=>{ const xs=D.filter(d=>d.area===a.key); if(!xs.length) return;
     const m=xs.reduce((p,c)=>c.harga_min<p.harga_min?c:p);
     box("Termurah " + a.label, jt(m.harga_min) + ` <small>${m.nama}</small>`); });
 }
@@ -170,11 +182,12 @@ function render(){
     c.innerHTML = `
       <span class="rank">#${i+1}</span>
       <button class="fav ${favs.has(fk)?"on":""}" title="Simpan ke favorit">★</button>
-      <div><span class="tag ${a.cls}">${a.label}</span><span class="tag ghost">${d.tipe}</span>${d.luas_m2?`<span class="tag ghost">${d.luas_m2} m²</span>`:""}<span class="tag ghost">${d.furnish||"-"}</span></div>
+      <div><span class="tag ${a.cls}">${a.label}</span><span class="tag ghost">${d.tipe}</span>${d.luas_m2?`<span class="tag ghost">${d.luas_m2} m²</span>`:""}${d.kategori==="Kos"?"":`<span class="tag ghost">${d.furnish||"-"}</span>`}</div>
       <div class="name">${d.nama}</div>
       <div class="price">${rp(d.harga_min)}${d.harga_max&&d.harga_max>d.harga_min?` <small>– ${rp(d.harga_max)} /bln</small>`:` <small>/bln</small>`}</div>
       <div class="meta">📍 ${d.kecamatan||""}${d.jarak!=null?` · ±${d.jarak.toFixed(1)} km dari Monas`:""}</div>
       ${d.gi?`<div class="gi"><b>Ke Grand Indonesia</b><span>🏍️ ${rg(d.gi.motor)} <small>(${d.gi.motor_km} km)</small></span><span>🚗 ${rg(d.gi.mobil)} <small>(${d.gi.mobil_km} km)</small></span></div>`:""}
+      ${d.kategori==="Kos"&&d.furnish?`<div class="meta">🛋️ ${d.furnish}</div>`:""}
       <div class="meta">🚆 ${d.akses||"-"}</div>
       <div class="note">${d.catatan||""}</div>
       ${d.sumber?`<a href="${d.sumber}" target="_blank" rel="noopener">Lihat sumber listing ↗</a>`:""}`;
@@ -190,7 +203,7 @@ function render(){
   });
 }
 foot.textContent = "Data dikumpulkan " + (window.APARTEMEN_UPDATED || "") + ". Harga bisa berubah — cek ulang ke agen/pemilik sebelum survei.";
-renderStats(); render();
+setKat(state.kat);
 </script>
 </body>
 </html>
