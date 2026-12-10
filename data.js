@@ -25,7 +25,15 @@ window.APARTEMEN = [
     45,
     65
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/green-park-view-ZMRea3l1kN1I19W8IFzKPWUAABe7wZrFvQUBZyft.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/green-park-view-UVUpmY65ciY0JXPDXNzD8pcyf6Tbmv6864SLP7di.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-8G3YRkwhUzYlhGNQehJYllaX0Z2HOxf67rBWLxWQ.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-GbG6RCxXdUkHsEhjY3gUu3J2BtOJ4VQ666KG7ja7.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-hIVp6WEx8RkgPbmTKIwCZIPLwdwtOI35XTyn6MeM.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-orQVHEWvxSlTXmvAPQQ3gWDQS8S7ngnrlCVGI7IP.png"
+  ]
  },
  {
   "nama": "Menara Latumenten",
@@ -52,7 +60,15 @@ window.APARTEMEN = [
     25,
     35
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/menara-latumenten-zXUOKOPECvxDkLNNzsQveLACtzuWzx3mpPnf5bBi.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-r6KAPxPFSXrioBurwBK6KOXLkYxPr8JvbhitDQed.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-ESQ1AcWoKs8WJJ1qC5R0d7Dcpn4K50RMjxKtD48L.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-zaQOGuVWadzX8aiWUS9mU2po6AaqI05gw3gTuocG.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-wpQzV7G048bsM45uPFDskRTGP8JOcU4PDu47ZhTS.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/outdoor-playground-zt2Rc4QG2vl1fEuM2HD4GhIGbe8YMzhLrSzj7i6z.png"
+  ]
  },
  {
   "nama": "City Park",
@@ -79,7 +95,14 @@ window.APARTEMEN = [
     40,
     55
    ]
-  }
+  },
+  "foto": [
+   "https://cdn.travelio.id/building/9cdf5-5a14d825d651cb7fb1314c24/city-park-apartment_l.jpg",
+   "https://cdn.travelio.id/hotel/6bdca-5ac70cd995bb3a56fccb955b/7e3a72a7-3aee-4ce6-ae9f-5db205683176_l.jpg",
+   "https://cdn.travelio.id/hotel/e163c-5ac70cd995bb3a56fccb955b/85734826-5f73-48b0-a89d-bd7fa234000e_l.jpg",
+   "https://cdn.travelio.id/hotel/22ced-5ac70cd995bb3a56fccb955b/8ef0d2f5-145f-411d-8e32-dcd4339a99b0_l.jpg",
+   "https://cdn.travelio.id/hotel/b81a1-5ac70cd995bb3a56fccb955b/515cf594-57d8-47cf-8ffe-8bae352292ef_l.jpg"
+  ]
  },
  {
   "nama": "Centro City",
@@ -106,7 +129,14 @@ window.APARTEMEN = [
     25,
     35
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/building-6acf3d783a2ce.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-6acf3d7955c95.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-6acf3d7a4b956.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-6acf3d7c1bcf9.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-6acf3d7dcc562.jpg"
+  ]
  },
  {
   "nama": "Belmont Residence",
@@ -133,7 +163,15 @@ window.APARTEMEN = [
     20,
     30
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/belmont-residence-xx9haJ1FZEiEGOXC5Pljo2Dj55MaT9u4OMasmRFb.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/belmont-residence-EKiRQub43AttrIWpwEWBbIwoWvx2hDr2IGQS9HxR.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/belmont-residence-jOx2xnB2OfUISzu4Dvq1YsyQKBSQyZ7ElfPO7k0X.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-cPPryrLzXX3oyVD6PHclOGnwN0fZPCfP3IY4IF2Z.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-LLdRiKkpQfFN3fbFWz9Et0kYRfBPjmIEtcaYFXgE.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-5BMxgZ6cdpfQGxldOXCmYAsblUxjTu55PTGHMuwb.png"
+  ]
  },
  {
   "nama": "Menara Latumenten",
@@ -160,7 +198,15 @@ window.APARTEMEN = [
     25,
     35
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/menara-latumenten-zXUOKOPECvxDkLNNzsQveLACtzuWzx3mpPnf5bBi.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-r6KAPxPFSXrioBurwBK6KOXLkYxPr8JvbhitDQed.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-ESQ1AcWoKs8WJJ1qC5R0d7Dcpn4K50RMjxKtD48L.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-zaQOGuVWadzX8aiWUS9mU2po6AaqI05gw3gTuocG.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-wpQzV7G048bsM45uPFDskRTGP8JOcU4PDu47ZhTS.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/outdoor-playground-zt2Rc4QG2vl1fEuM2HD4GhIGbe8YMzhLrSzj7i6z.png"
+  ]
  },
  {
   "nama": "Puri Mansion",
@@ -187,7 +233,8 @@ window.APARTEMEN = [
     30,
     40
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Daan Mogot City",
@@ -214,7 +261,8 @@ window.APARTEMEN = [
     45,
     70
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Green Park View",
@@ -241,7 +289,15 @@ window.APARTEMEN = [
     45,
     65
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/green-park-view-ZMRea3l1kN1I19W8IFzKPWUAABe7wZrFvQUBZyft.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/green-park-view-UVUpmY65ciY0JXPDXNzD8pcyf6Tbmv6864SLP7di.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-8G3YRkwhUzYlhGNQehJYllaX0Z2HOxf67rBWLxWQ.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-GbG6RCxXdUkHsEhjY3gUu3J2BtOJ4VQ666KG7ja7.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-hIVp6WEx8RkgPbmTKIwCZIPLwdwtOI35XTyn6MeM.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-orQVHEWvxSlTXmvAPQQ3gWDQS8S7ngnrlCVGI7IP.png"
+  ]
  },
  {
   "nama": "Green Palm Residence",
@@ -268,7 +324,14 @@ window.APARTEMEN = [
     35,
     50
    ]
-  }
+  },
+  "foto": [
+   "https://cdn.travelio.id/building/50a07-5df98f8654d7cb76ac0db9f8/apartment-green-palm-residences_l.jpg",
+   "https://cdn.travelio.id/hotel/8bd84-632eab14edc72515da7ff2d4/image-22-07-2025-09-51_l.jpg",
+   "https://cdn.travelio.id/hotel/4bfcd-632eab14edc72515da7ff2d4/image-22-07-2025-09-51_l.jpg",
+   "https://cdn.travelio.id/hotel/b8eac-632eab14edc72515da7ff2d4/image-22-07-2025-09-51_l.jpg",
+   "https://cdn.travelio.id/hotel/f1710-632eab14edc72515da7ff2d4/image-22-07-2025-09-51_l.jpg"
+  ]
  },
  {
   "nama": "Puri Park View",
@@ -295,7 +358,8 @@ window.APARTEMEN = [
     25,
     35
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "The Boutique at Kemayoran",
@@ -322,7 +386,15 @@ window.APARTEMEN = [
     20,
     30
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/the-boutique-apartement-qjPzdoI6a6qOMmbX1Sjh2cq3V6dmlimqAuPT0eUi.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/gallery/apartment/boutique59d1e06c18230.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/the-boutique-apartement-RIHWYLXI4M4lTPLbQ1uSJzmUpPlDOoZX3b2QDZbs.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/the-boutique-apartement-01Sns6YMucg1iT3PpdAKD9GKNOgKTcBhyjQc2E3c.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/the-boutique-apartement-DjHKYwdDqtMWMWJgqqOxRxFlfcAlKfz5wvaNzFRp.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/gallery/apartment/the-boutique5aa20820d1f30.jpg"
+  ]
  },
  {
   "nama": "Centro City",
@@ -349,7 +421,14 @@ window.APARTEMEN = [
     25,
     35
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/building-6acf3d783a2ce.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-6acf3d7955c95.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-6acf3d7a4b956.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-6acf3d7c1bcf9.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-6acf3d7dcc562.jpg"
+  ]
  },
  {
   "nama": "City Park",
@@ -376,7 +455,14 @@ window.APARTEMEN = [
     40,
     55
    ]
-  }
+  },
+  "foto": [
+   "https://cdn.travelio.id/building/9cdf5-5a14d825d651cb7fb1314c24/city-park-apartment_l.jpg",
+   "https://cdn.travelio.id/hotel/6bdca-5ac70cd995bb3a56fccb955b/7e3a72a7-3aee-4ce6-ae9f-5db205683176_l.jpg",
+   "https://cdn.travelio.id/hotel/e163c-5ac70cd995bb3a56fccb955b/85734826-5f73-48b0-a89d-bd7fa234000e_l.jpg",
+   "https://cdn.travelio.id/hotel/22ced-5ac70cd995bb3a56fccb955b/8ef0d2f5-145f-411d-8e32-dcd4339a99b0_l.jpg",
+   "https://cdn.travelio.id/hotel/b81a1-5ac70cd995bb3a56fccb955b/515cf594-57d8-47cf-8ffe-8bae352292ef_l.jpg"
+  ]
  },
  {
   "nama": "Madison Park",
@@ -403,7 +489,15 @@ window.APARTEMEN = [
     20,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/madison-park-Epi67gd1UD2LaQqc2ca7dV8OpV6J5Y0LrJXLewHB.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/madison-park-MoRs9KUoncwg38RzpkRTO0SwMaHSO2PvrQvxQ9QI.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-WJTuIaJ0iuJgwHAcAqAe9FrqJx9sw30DduU1IOTz.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-xT5e42UGSK8h2CmzTniv1BaJn6QXV5hnPxHrJvsY.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-bBkmzxTXZ4SttxT6ffxJYWmD6WAGKskF4WDZVGNQ.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-tgyxUdHjVXgwKhzpE3kNvsAt17pfRIWc9m5XU60S.png"
+  ]
  },
  {
   "nama": "Citra Living",
@@ -430,7 +524,14 @@ window.APARTEMEN = [
     45,
     70
    ]
-  }
+  },
+  "foto": [
+   "https://cdn.travelio.id/building/34dd9-602c97bd9067bb298c915d61/apartemen-citra-living_l.jpg",
+   "https://cdn.travelio.id/hotel/b64c1-69dc586e626b72d1fd8ab3de/0323-6-_l.jpg",
+   "https://cdn.travelio.id/hotel/02ff2-69dc586e626b72d1fd8ab3de/0323-1-_l.jpg",
+   "https://cdn.travelio.id/hotel/b0a70-69dc586e626b72d1fd8ab3de/0323-3-_l.jpg",
+   "https://cdn.travelio.id/hotel/1b6b4-69dc586e626b72d1fd8ab3de/0323-8-_l.jpg"
+  ]
  },
  {
   "nama": "Season City",
@@ -457,7 +558,15 @@ window.APARTEMEN = [
     20,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/season-city-pkvZdQ4YKccbKBnyt9H9FU9OLOpyLqfwGPW79Cxz.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/season-city-VOec6bBwaf9s4I0F0ALmQggWIbuVwnU9bwR1NhlG.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-rYbHblxmynqhMxSGM5tSle7BUVqVYyi5M6WZom0E.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-Nwx1W1UcM1CaZA4JVbfmsa7eCNCGfq7gmlKlQlSg.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/season-city-voKbAF5zrn1XZsys7JteV2B4Hyd2iQrioO9ct45v.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/outdoor-playground-Xzpws9nQZu2MHZuEhecLIUD47NE8AMCbShesqrkj.png"
+  ]
  },
  {
   "nama": "Puri Park View",
@@ -484,7 +593,8 @@ window.APARTEMEN = [
     25,
     35
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Graha Cempaka Mas",
@@ -511,7 +621,12 @@ window.APARTEMEN = [
     20,
     30
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/gallery/apartment/side-view5aa1fc53692e6.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/gallery/apartment/front-view5aa1fc4596140.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/gallery/apartment/entrance5aa1fc36431ba.jpg"
+  ]
  },
  {
   "nama": "Belmont Residence",
@@ -538,7 +653,15 @@ window.APARTEMEN = [
     20,
     30
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/belmont-residence-xx9haJ1FZEiEGOXC5Pljo2Dj55MaT9u4OMasmRFb.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/belmont-residence-EKiRQub43AttrIWpwEWBbIwoWvx2hDr2IGQS9HxR.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/belmont-residence-jOx2xnB2OfUISzu4Dvq1YsyQKBSQyZ7ElfPO7k0X.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-cPPryrLzXX3oyVD6PHclOGnwN0fZPCfP3IY4IF2Z.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-LLdRiKkpQfFN3fbFWz9Et0kYRfBPjmIEtcaYFXgE.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-5BMxgZ6cdpfQGxldOXCmYAsblUxjTu55PTGHMuwb.png"
+  ]
  },
  {
   "nama": "Puri Kemayoran",
@@ -565,7 +688,12 @@ window.APARTEMEN = [
     20,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/gallery/apartment/entrance5a962668ea3cb.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/gallery/apartment/front-view5a96267d39df1.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/gallery/apartment/corner5a962689ef817.jpg"
+  ]
  },
  {
   "nama": "Puri Kemayoran",
@@ -592,7 +720,12 @@ window.APARTEMEN = [
     20,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/gallery/apartment/entrance5a962668ea3cb.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/gallery/apartment/front-view5a96267d39df1.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/gallery/apartment/corner5a962689ef817.jpg"
+  ]
  },
  {
   "nama": "Mediterania Garden Residence 1",
@@ -619,7 +752,15 @@ window.APARTEMEN = [
     20,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/mediterania-garden-residence-1-zbcAKSGGkb5om7AAOJUIHOIIRXR9RqIQ1DsE3rUA.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/mediterania-garden-1-LQxmBDu58whsy7oN2g3W8U4zCZGRlTYboHs8dNPx.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-Lv085kDl0Tv6HJakZHni4yx9u1tRbBviICIJ0VIF.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-P9Q9U3cLwfPpO3NZOo6t1SrpRtgPp58vh7sXIUEt.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-emGyuvwlAAF4Pi0oY7Hoi7AeBSkKayEntM0cmotX.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-iVa0fjsm0mhX9kxeiQPDsVg7xiIvkboFxqHMzhIR.png"
+  ]
  },
  {
   "nama": "Mediterania Palace Kemayoran",
@@ -646,7 +787,15 @@ window.APARTEMEN = [
     20,
     30
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/mediterania-palace-hTqRSwYvVVSHJgW3c5xiS4e275IcYUf04I1mFIhZ.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/mediterania-palace-kemayoran-ldPJpMW7mYwxwpohDOPnGjpcNRBD0lPyKUzEQSg8.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-zcUoJP5dO1HYaSXFQWxmnA5Gk3CxzuW6OQH096ca.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-IdbBDg678I1P4GV3rIjGlmPKt0ehvOregaMXYiIt.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-zv1wEYvPf88pKqco4qHCauEdVgw9OMdSqiY6RGr4.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/outdoor-playground-jYbPNr3nupzIwVWG643e0U9jWSuKJnI9jENJ7OcQ.png"
+  ]
  },
  {
   "nama": "Salemba Residence",
@@ -673,7 +822,15 @@ window.APARTEMEN = [
     15,
     20
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/salemba-residence-bDsznTHpljfR43zqqvkFUDWgd7sGhHElT8G8X7mj.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/salemba-residence-B5DJT3z2gb3BWf9qj4ZNLaLGSIGRkMkywK4cbMpB.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-YqVx5aB8f1wyk75VTP3d9kZsBztHF0LIMGiTU37H.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-LmOAaJKNRjIA7MaN3fiHrrTkaersHfGIhFe3v3LN.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-8gcPPWIsumDKDVwmWyxrNVjFjo5fcDPJCoCtvXA5.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/master-bedroom-fBbWte5WV4Lmcsep5MHI77WG4M4S4gEYXhbYE3iQ.png"
+  ]
  },
  {
   "nama": "Puri Mansion",
@@ -700,7 +857,8 @@ window.APARTEMEN = [
     30,
     40
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Mediterania Boulevard Kemayoran",
@@ -727,7 +885,15 @@ window.APARTEMEN = [
     20,
     30
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/mediterania-boulevard-kemayoran-6AwQfUB2y1FLnX3cY4Q7PsLPsv8PEolCUTqnmjP6.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/mediterania-boulevard-kemayoran-N8deqgr0Cs7TARXHNB80JBwz9tWEmxHTdTkRzBFP.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-5TieoNfLnZOduDqx9aG3RhHmkQUkaMLcxB7Ofm2t.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-usoUq5ycQ8RXXJ5jzpZcNmRQHIua4AVr2i3vUJrU.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-LnNdfcVOLWr8YziGQrzLooB0ECJBlhO7569XN1OU.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-42RFE49RwQCFivi1CsJOSwy4j4N5YqPGWbLapejy.png"
+  ]
  },
  {
   "nama": "Westmark",
@@ -754,7 +920,15 @@ window.APARTEMEN = [
     15,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/westmark-residence-AXgO7DDWQIAPH3G0Ko7q0cRhlrFcfm7tvgNVKEay.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-fcYZYC45tjVlNzHOG61Qo9GwIzEWkPIYc2Ket8bX.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-QK7biVdcbamNVG0PoQIWXHrJ2g3hefcmRu9Oyg1o.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-CIJ7x40LAhvdZO84mqjotgLMa2GBi6TEPus7v8XS.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-ZCggNfWyYUNFXYQZ7rSvHObXqGYwkGSk5QZRr9dm.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-Cmokdk2wnk5JCcgvL6mVYQi2AV9bjC6YPnRiRmsC.png"
+  ]
  },
  {
   "nama": "Puri Orchard",
@@ -781,7 +955,14 @@ window.APARTEMEN = [
     30,
     45
    ]
-  }
+  },
+  "foto": [
+   "https://cdn.travelio.id/building/2bcc7-5c3c2654061193101900475f/puri-orchard-apartment_l.jpg",
+   "https://cdn.travelio.id/hotel/8db78-6877cfcc0acfb9c2923e2762/IMG-6183_l.jpg",
+   "https://cdn.travelio.id/hotel/c94be-6877cfcc0acfb9c2923e2762/IMG-6171_l.jpg",
+   "https://cdn.travelio.id/hotel/2b666-6877cfcc0acfb9c2923e2762/IMG-6178_l.jpg",
+   "https://cdn.travelio.id/hotel/3919a-6877cfcc0acfb9c2923e2762/IMG-6192_l.jpg"
+  ]
  },
  {
   "nama": "Season City",
@@ -808,7 +989,15 @@ window.APARTEMEN = [
     20,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/season-city-pkvZdQ4YKccbKBnyt9H9FU9OLOpyLqfwGPW79Cxz.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/season-city-VOec6bBwaf9s4I0F0ALmQggWIbuVwnU9bwR1NhlG.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-rYbHblxmynqhMxSGM5tSle7BUVqVYyi5M6WZom0E.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-Nwx1W1UcM1CaZA4JVbfmsa7eCNCGfq7gmlKlQlSg.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/season-city-voKbAF5zrn1XZsys7JteV2B4Hyd2iQrioO9ct45v.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/outdoor-playground-Xzpws9nQZu2MHZuEhecLIUD47NE8AMCbShesqrkj.png"
+  ]
  },
  {
   "nama": "Mediterania Gajah Mada",
@@ -835,7 +1024,14 @@ window.APARTEMEN = [
     15,
     20
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/building-6acf3daea149f.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/building-6acf3daf88c17.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-6acf3db06e726.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-6acf3db1966ff.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-6acf3db30c391.jpg"
+  ]
  },
  {
   "nama": "Mediterania Garden Residence 2",
@@ -862,7 +1058,15 @@ window.APARTEMEN = [
     20,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/mediterania-garden-residence-2-M2yWD0j9PeczJ3tnt32eDoWnmjURQhJ11dVQx2JY.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/mediterania-garden-residence-2-aAIYhkndFoH11uCqCUGDkK60anqHBK5HUwafuyxt.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-nvvv1xRzUD7jLUTlXYORVJqbvl688PQPxueCt72j.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-WsRQix5COVGb6IX5qv6u7i77kZ9RdlXyC5lKJW8l.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-Wi4uO6DPIa8ar5G46vbI9KGMRHI49etltuuXhFSk.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-WUVVmkSEurAkRDZt8Z6XzO6E3iZRec6qRsBOJkFF.png"
+  ]
  },
  {
   "nama": "Green Central City",
@@ -889,7 +1093,15 @@ window.APARTEMEN = [
     15,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/green-central-city-9BvklIUGbY8p4lu55IHTqwjVkgrcJ39bhGoNjQLr.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-WuAWqdKQTtQctwkdpFAGyVAMIgYlJ23BTClKb6TL.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-FM3CF6j2XQ1JOMvP1wahHQQnZq8RhFEWfB40GuyD.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-fAorwjZPwoFQCN1m1WrJWrhirAifyEphZgd1UV4U.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-xqqXgu7QUhHD3txfLjNoQ7QszGW40D6eeNNrydcU.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-MhXe2mFST1BSF2KHurc7TkiEBhpf4bV4i1cCaVoN.jpg"
+  ]
  },
  {
   "nama": "The Boutique at Kemayoran",
@@ -916,7 +1128,15 @@ window.APARTEMEN = [
     20,
     30
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/the-boutique-apartement-qjPzdoI6a6qOMmbX1Sjh2cq3V6dmlimqAuPT0eUi.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/gallery/apartment/boutique59d1e06c18230.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/the-boutique-apartement-RIHWYLXI4M4lTPLbQ1uSJzmUpPlDOoZX3b2QDZbs.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/the-boutique-apartement-01Sns6YMucg1iT3PpdAKD9GKNOgKTcBhyjQc2E3c.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/the-boutique-apartement-DjHKYwdDqtMWMWJgqqOxRxFlfcAlKfz5wvaNzFRp.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/gallery/apartment/the-boutique5aa20820d1f30.jpg"
+  ]
  },
  {
   "nama": "Menteng Square",
@@ -943,7 +1163,15 @@ window.APARTEMEN = [
     15,
     20
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/menteng-square-D3HYbA9Jm1VQZfICB5pd3LraJsE9XHppHOjHmkUx.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/menteng-square-ugYYM0mvyu3xEqqIJ5lR8ePL88Dfk3vh8dasPT2A.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-SY9newhNNi7VQYuFlhDKMYo8tzwmmHSkE5ArlSD7.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-VFYOUocreJ3HXjUimtmd7a9k4cWGEIL4AWHOzsVS.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/outdoor-playground-tFqukGj3W0952no7z5xrNgmXW1obmP7Wn8ZftHWR.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/outdoor-playground-eicINEuc7QNX5bQPfAlemjNxWGdmuIFeXGA9dl4q.png"
+  ]
  },
  {
   "nama": "Green Pramuka City",
@@ -970,7 +1198,8 @@ window.APARTEMEN = [
     20,
     25
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "West Vista / The Crest West Vista",
@@ -997,7 +1226,14 @@ window.APARTEMEN = [
     30,
     45
    ]
-  }
+  },
+  "foto": [
+   "https://cdn.travelio.id/building/81bee-5d075ec8aebf8474f52a070c/west-vista-apartment_l.jpg",
+   "https://cdn.travelio.id/hotel/210e5-697ed43edf3c253f0431d28c/1543-13-_l.jpg",
+   "https://cdn.travelio.id/hotel/3ec8c-697ed43edf3c253f0431d28c/1543-1-_l.jpg",
+   "https://cdn.travelio.id/hotel/2e2ed-697ed43edf3c253f0431d28c/1543-5-_l.jpg",
+   "https://cdn.travelio.id/hotel/5e61d-697ed43edf3c253f0431d28c/1543-10-_l.jpg"
+  ]
  },
  {
   "nama": "Metro Park Residence",
@@ -1024,7 +1260,8 @@ window.APARTEMEN = [
     20,
     30
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Taman Anggrek Residence",
@@ -1051,7 +1288,15 @@ window.APARTEMEN = [
     15,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/taman-anggrek-residence-0tpccFfpzbfFUQVPiEf1cMk5DoEhqyd8Yl3mMBLO.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-RZUsNOs5zZBAG7ld2zdwRpB9Frc1BHngtUWBmv9y.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-Y8YObr6JtkkfyKCWVwiwytogKoJvd3ZSav9nIk4y.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-eLy7wQfXtOfIT8E8taglwMT5WEHSuxZ23BZtLxz6.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-h9zx8ofsWmd66YHTuN5CQtg6IkSnK78YncXDuymb.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-vyqUrpUBQoZDCZheBLup3iyCo08JQQRWBaG9EG0B.png"
+  ]
  },
  {
   "nama": "Menteng Square",
@@ -1078,7 +1323,15 @@ window.APARTEMEN = [
     15,
     20
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/menteng-square-D3HYbA9Jm1VQZfICB5pd3LraJsE9XHppHOjHmkUx.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/menteng-square-ugYYM0mvyu3xEqqIJ5lR8ePL88Dfk3vh8dasPT2A.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-SY9newhNNi7VQYuFlhDKMYo8tzwmmHSkE5ArlSD7.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-VFYOUocreJ3HXjUimtmd7a9k4cWGEIL4AWHOzsVS.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/outdoor-playground-tFqukGj3W0952no7z5xrNgmXW1obmP7Wn8ZftHWR.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/outdoor-playground-eicINEuc7QNX5bQPfAlemjNxWGdmuIFeXGA9dl4q.png"
+  ]
  },
  {
   "nama": "Green Pramuka City",
@@ -1105,7 +1358,8 @@ window.APARTEMEN = [
     20,
     25
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Ciputra International",
@@ -1132,7 +1386,14 @@ window.APARTEMEN = [
     30,
     45
    ]
-  }
+  },
+  "foto": [
+   "https://cdn.travelio.id/building/87e5c-5ba07b1201bc93018978affa/ciputra-international_l.jpg",
+   "https://cdn.travelio.id/hotel/77837-674b08b7b85793a873d17258/image-22-07-2025-15-09_l.jpg",
+   "https://cdn.travelio.id/hotel/163ee-674b08b7b85793a873d17258/image-22-07-2025-15-09_l.jpg",
+   "https://cdn.travelio.id/hotel/d0dd3-674b08b7b85793a873d17258/image-22-07-2025-15-09_l.jpg",
+   "https://cdn.travelio.id/hotel/54f51-674b08b7b85793a873d17258/image-22-07-2025-15-09_l.jpg"
+  ]
  },
  {
   "nama": "Grand Palace Kemayoran",
@@ -1159,7 +1420,14 @@ window.APARTEMEN = [
     20,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://cdn.travelio.id/building/1be88-597176209b21ab745be80792/grand-palace-kemayoran_l.jpg",
+   "https://cdn.travelio.id/hotel/c59ee-632df42cf08f94209aa2e27c/DSC-1636_l.jpg",
+   "https://cdn.travelio.id/hotel/fd5e8-632df42cf08f94209aa2e27c/DSC-1637_l.jpg",
+   "https://cdn.travelio.id/hotel/266f5-632df42cf08f94209aa2e27c/DSC-1639_l.jpg",
+   "https://cdn.travelio.id/hotel/2b012-632df42cf08f94209aa2e27c/DSC-1642_l.jpg"
+  ]
  },
  {
   "nama": "Puri Mansion",
@@ -1186,7 +1454,14 @@ window.APARTEMEN = [
     30,
     40
    ]
-  }
+  },
+  "foto": [
+   "https://cdn.travelio.id/building/5b397-5bc5a7c78fe91b4a0bcdca3b/puri-mansion-apartment_l.jpg",
+   "https://cdn.travelio.id/hotel/bf8e2-64018e366524bd368a77264f/DSC05857_l.jpg",
+   "https://cdn.travelio.id/hotel/ab2c3-64018e366524bd368a77264f/DSC05871_l.jpg",
+   "https://cdn.travelio.id/hotel/648b6-64018e366524bd368a77264f/DSC05851_l.jpg",
+   "https://cdn.travelio.id/hotel/914a0-64018e366524bd368a77264f/DSC05868_l.jpg"
+  ]
  },
  {
   "nama": "Ciputra International",
@@ -1213,7 +1488,14 @@ window.APARTEMEN = [
     30,
     45
    ]
-  }
+  },
+  "foto": [
+   "https://cdn.travelio.id/building/87e5c-5ba07b1201bc93018978affa/ciputra-international_l.jpg",
+   "https://cdn.travelio.id/hotel/77837-674b08b7b85793a873d17258/image-22-07-2025-15-09_l.jpg",
+   "https://cdn.travelio.id/hotel/163ee-674b08b7b85793a873d17258/image-22-07-2025-15-09_l.jpg",
+   "https://cdn.travelio.id/hotel/d0dd3-674b08b7b85793a873d17258/image-22-07-2025-15-09_l.jpg",
+   "https://cdn.travelio.id/hotel/54f51-674b08b7b85793a873d17258/image-22-07-2025-15-09_l.jpg"
+  ]
  },
  {
   "nama": "Puri Orchard",
@@ -1240,7 +1522,14 @@ window.APARTEMEN = [
     30,
     45
    ]
-  }
+  },
+  "foto": [
+   "https://cdn.travelio.id/building/2bcc7-5c3c2654061193101900475f/puri-orchard-apartment_l.jpg",
+   "https://cdn.travelio.id/hotel/8db78-6877cfcc0acfb9c2923e2762/IMG-6183_l.jpg",
+   "https://cdn.travelio.id/hotel/c94be-6877cfcc0acfb9c2923e2762/IMG-6171_l.jpg",
+   "https://cdn.travelio.id/hotel/2b666-6877cfcc0acfb9c2923e2762/IMG-6178_l.jpg",
+   "https://cdn.travelio.id/hotel/3919a-6877cfcc0acfb9c2923e2762/IMG-6192_l.jpg"
+  ]
  },
  {
   "nama": "Mediterania Gajah Mada",
@@ -1267,7 +1556,14 @@ window.APARTEMEN = [
     15,
     20
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/building-6acf3daea149f.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/building-6acf3daf88c17.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-6acf3db06e726.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-6acf3db1966ff.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-6acf3db30c391.jpg"
+  ]
  },
  {
   "nama": "Springhill Terrace Residence",
@@ -1294,7 +1590,15 @@ window.APARTEMEN = [
     20,
     30
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/springhill-terrace-XfERMFmT5aHVl2uocm0po95ZNd2r8KHXhoOfbuc1.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/springhill-terrace-SmszIwNzyMUXb0HIXxX6FVbb0UdmeNp83gc7iEzK.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-G8oOWhkc4KHz4APvkhQtcQwPvAEz723nKAmH2mFQ.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/springhill-terrace-qCfpB0aa1wYzolD231rMYkGMKh29dQGc63dx2fQt.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lounge-TxqJabvOChPjaDpD3dkr1sbi6PGO3HvJfgQ5vF5b.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lounge-mkdQfOjMCxQs30OG4AzkRgU7acXZ5TNe17M6t6DO.png"
+  ]
  },
  {
   "nama": "Mediterania Garden Residence 2",
@@ -1321,7 +1625,15 @@ window.APARTEMEN = [
     20,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/mediterania-garden-residence-2-M2yWD0j9PeczJ3tnt32eDoWnmjURQhJ11dVQx2JY.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/mediterania-garden-residence-2-aAIYhkndFoH11uCqCUGDkK60anqHBK5HUwafuyxt.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-nvvv1xRzUD7jLUTlXYORVJqbvl688PQPxueCt72j.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-WsRQix5COVGb6IX5qv6u7i77kZ9RdlXyC5lKJW8l.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-Wi4uO6DPIa8ar5G46vbI9KGMRHI49etltuuXhFSk.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-WUVVmkSEurAkRDZt8Z6XzO6E3iZRec6qRsBOJkFF.png"
+  ]
  },
  {
   "nama": "Metro Park Residence",
@@ -1348,7 +1660,8 @@ window.APARTEMEN = [
     20,
     30
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Grand Palace Kemayoran",
@@ -1375,7 +1688,10 @@ window.APARTEMEN = [
     20,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/unit/6871/bedroom-1-36xU3mtXM75SLu3LXYd1LUjL6Da2rdfrLkPTQ432.png"
+  ]
  },
  {
   "nama": "Salemba Residence",
@@ -1402,7 +1718,15 @@ window.APARTEMEN = [
     15,
     20
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/salemba-residence-bDsznTHpljfR43zqqvkFUDWgd7sGhHElT8G8X7mj.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/salemba-residence-B5DJT3z2gb3BWf9qj4ZNLaLGSIGRkMkywK4cbMpB.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-YqVx5aB8f1wyk75VTP3d9kZsBztHF0LIMGiTU37H.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-LmOAaJKNRjIA7MaN3fiHrrTkaersHfGIhFe3v3LN.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-8gcPPWIsumDKDVwmWyxrNVjFjo5fcDPJCoCtvXA5.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/master-bedroom-fBbWte5WV4Lmcsep5MHI77WG4M4S4gEYXhbYE3iQ.png"
+  ]
  },
  {
   "nama": "GP Plaza",
@@ -1429,7 +1753,14 @@ window.APARTEMEN = [
     10,
     15
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/building-6acf3dc81dde4.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/building-6acf3dc925349.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-6acf3dca1c1fb.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-6acf3dcb2a0a5.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-6acf3dcc3f565.jpg"
+  ]
  },
  {
   "nama": "The Mansion Kemayoran Jasmine",
@@ -1456,7 +1787,15 @@ window.APARTEMEN = [
     20,
     30
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/the-mansion-kemayoran-jasmine-5T1P2mnPVhzGc1JBnzfSKr9xoEE0SAhCsAwOZqqy.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/the-mansion-kemayoran-jasmine-NQAGq6gbYX7HJdjviHqsRRr7SMQCQGRhDsCiPhGS.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-ObAW3YscmjozXjYb3AANo5BwfbEODvm8Du79Llwr.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-TTAdKd0WnMdDt1qIYa0vxkN5BxNTl7ZNZfmk90aw.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-GLmuVGnArDgCeJYBnbKFojGxoLRzEIN4Upc7ONmJ.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-wfoeB8ghPAGjO93sHopS3nZVVExDqsNmvgifGH2p.png"
+  ]
  },
  {
   "nama": "Royal Mediterania Garden Residence",
@@ -1483,7 +1822,15 @@ window.APARTEMEN = [
     20,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/royal-mediterania-garden-xrnW7k6HONen2dJhEA8WU8N0zGvBtNJGeBKvK4yj.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-Wr1ez4NJ6w5N90S9oxziwY8r2QTtogfZrbwU0Gfv.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-ygArVoasjO914bJ1ub18f8DfPODoIJ0UWyDZq3V7.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-LUeub14dVurYLtdbDrYfWQ3zMPlSY7vYdxX5iL5N.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-SZ06v973Z9KhkP15rUayrEoB4igTK1vV33AT68zc.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-6oMK8skYPbcrjykmAJNhmEy7CBGp6pY0DM3xX6V1.png"
+  ]
  },
  {
   "nama": "Green Central City",
@@ -1510,7 +1857,15 @@ window.APARTEMEN = [
     15,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/green-central-city-9BvklIUGbY8p4lu55IHTqwjVkgrcJ39bhGoNjQLr.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-WuAWqdKQTtQctwkdpFAGyVAMIgYlJ23BTClKb6TL.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-FM3CF6j2XQ1JOMvP1wahHQQnZq8RhFEWfB40GuyD.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-fAorwjZPwoFQCN1m1WrJWrhirAifyEphZgd1UV4U.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-xqqXgu7QUhHD3txfLjNoQ7QszGW40D6eeNNrydcU.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-MhXe2mFST1BSF2KHurc7TkiEBhpf4bV4i1cCaVoN.jpg"
+  ]
  },
  {
   "nama": "Puri Garden Apartment",
@@ -1537,7 +1892,14 @@ window.APARTEMEN = [
     25,
     35
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/building-6acf3e9dec373.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-6acf3e9eef1b2.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-6acf3ea003f64.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-6acf3ea1459a0.jpg",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-6acf3ea252666.jpg"
+  ]
  },
  {
   "nama": "Cosmo Terrace (Thamrin City)",
@@ -1564,7 +1926,15 @@ window.APARTEMEN = [
     5,
     5
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/cosmo-terrace-TkMo27iRuOHYYLvQPKsPmlRA921qRvFozp5Y0k4K.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/cosmo-terrace-ghEj1WKz5uAt48CJJRZWsJWJJoEgWvusvnZTN1ft.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-OIfuFgTq7ViclqdDdG63eif2Dl8szyd4j9H7zNrg.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-yXxswhBv62C2qvbroJG7ZVAkq080nXc7pWV6hENB.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-xwrftA5dagOWf6qypYSmdJOYHyjcVp8SextjFHvx.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-3DKOub7kLxiAToG5VF7EWIUzW27g4dNAZT1bV3ab.png"
+  ]
  },
  {
   "nama": "Cosmo Terrace (Thamrin City)",
@@ -1591,7 +1961,15 @@ window.APARTEMEN = [
     5,
     5
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/cosmo-terrace-TkMo27iRuOHYYLvQPKsPmlRA921qRvFozp5Y0k4K.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/cosmo-terrace-ghEj1WKz5uAt48CJJRZWsJWJJoEgWvusvnZTN1ft.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-OIfuFgTq7ViclqdDdG63eif2Dl8szyd4j9H7zNrg.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-yXxswhBv62C2qvbroJG7ZVAkq080nXc7pWV6hENB.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-xwrftA5dagOWf6qypYSmdJOYHyjcVp8SextjFHvx.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-3DKOub7kLxiAToG5VF7EWIUzW27g4dNAZT1bV3ab.png"
+  ]
  },
  {
   "nama": "Menteng Park",
@@ -1618,7 +1996,15 @@ window.APARTEMEN = [
     10,
     15
    ]
-  }
+  },
+  "foto": [
+   "https://cdn.travelio.id/building/7fe79-5a61ac5be7f6546f852ba8bb/DSCF0442_n.jpeg",
+   "https://cdn.travelio.id/building/7fe79-5a61ac5be7f6546f852ba8bb/DSCF0442_l.jpeg",
+   "https://cdn.travelio.id/hotel/47f11-5fcef7afd944184887b0eeb2/DSC04870_l.jpg",
+   "https://cdn.travelio.id/hotel/dae0a-5fcef7afd944184887b0eeb2/DSC04866_l.jpg",
+   "https://cdn.travelio.id/hotel/09aea-5fcef7afd944184887b0eeb2/DSC04873_l.jpg",
+   "https://cdn.travelio.id/hotel/f7b4c-5fcef7afd944184887b0eeb2/DSC04864_l.jpg"
+  ]
  },
  {
   "nama": "Sudirman Park",
@@ -1645,7 +2031,15 @@ window.APARTEMEN = [
     10,
     10
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/sudirman-park-aKDmmqfhIrB9cXz2fnaWhRm6egFjniIuMZHu2WXI.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/sudirman-park-hCJwoSmvVoVl8rET1GrKPUrXOGDOcN7ujBYdn4Ep.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-yJNVVFLPD6CpE4L27YCpaoVOR9LCwDSTs9G2Gk9C.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-GOt21pJQ8KCDySQjMlVMLG4XMyowXERBr1Y9AQdp.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-HPZo7ythwk09ABy1rs7Xs8hSVnFZofHxihRUEN39.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-E9JxVHzU7ZCh4K40wBCrL85yeCr9YbaD4vXcfqsv.png"
+  ]
  },
  {
   "nama": "CitraLake Suites",
@@ -1672,7 +2066,15 @@ window.APARTEMEN = [
     40,
     60
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/citralake-suites-iXMwpBvI2yb58rA6U8n3ft29vUrpDiHkjuH4cm0U.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/citralake-suites-AWfzyit38H4oe0pmywnd80h0OJo8LUMhl7N9Q6k0.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/enterance-gate-qIdbhwi49hUgTypw5uIh8gfPIT2xULItKYnxUSeM.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-CVpUMwVfF8HOeJj00eJZV8DRMCQVG0haN38Pl1Cr.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-oqNNjaAqRIhv0PoHKsS1IZ9W80zEiNYQLPQWdV5r.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-yrgrNKb03U6IxTjckYepfBgHT2FdPZyrfA66zh9d.png"
+  ]
  },
  {
   "nama": "Thamrin Executive Residence",
@@ -1699,7 +2101,15 @@ window.APARTEMEN = [
     5,
     5
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/thamrin-executive-MNK5iwOgImIbgF4jR3mOW759h4rm4u1Tzx60IJeX.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/thamrin-executive-BaDQDTf3jjseOocFcLYSxEJ0lQ1cf2CLRRW6zzlB.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-vu9h4FzM5Ccgwc2ZSUGfCEqz42ZY8yNaLNmOIMna.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-NSDYQtZRrh74QTDyk61sb2iMBZn57CB0GaJrrgnX.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-e0zsa4ze3fkOVrGVNMIFhpI6aaUGDo3nBql1IQ2o.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-d07378LyooEUrQ6ebrZQ4JW40dE4xuMZ0VRplAO2.png"
+  ]
  },
  {
   "nama": "Sudirman Park",
@@ -1726,7 +2136,15 @@ window.APARTEMEN = [
     10,
     10
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/sudirman-park-aKDmmqfhIrB9cXz2fnaWhRm6egFjniIuMZHu2WXI.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/sudirman-park-hCJwoSmvVoVl8rET1GrKPUrXOGDOcN7ujBYdn4Ep.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-yJNVVFLPD6CpE4L27YCpaoVOR9LCwDSTs9G2Gk9C.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-GOt21pJQ8KCDySQjMlVMLG4XMyowXERBr1Y9AQdp.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-HPZo7ythwk09ABy1rs7Xs8hSVnFZofHxihRUEN39.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-E9JxVHzU7ZCh4K40wBCrL85yeCr9YbaD4vXcfqsv.png"
+  ]
  },
  {
   "nama": "AKR Gallery West Residence",
@@ -1753,7 +2171,8 @@ window.APARTEMEN = [
     20,
     30
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "St. Moritz Puri (The Royal Residences)",
@@ -1780,7 +2199,14 @@ window.APARTEMEN = [
     30,
     40
    ]
-  }
+  },
+  "foto": [
+   "https://cdn.travelio.id/building/8f9c3-595f538452b5b62253e57cfd/st-moritz-puri_l.jpg",
+   "https://cdn.travelio.id/hotel/eb1fe-61261509e9b5323dd53f1bf1/20220202-DSC04744_l.jpg",
+   "https://cdn.travelio.id/hotel/26f91-61261509e9b5323dd53f1bf1/20220202-DSC04724_l.jpg",
+   "https://cdn.travelio.id/hotel/e90f4-61261509e9b5323dd53f1bf1/20220202-DSC04731_l.jpg",
+   "https://cdn.travelio.id/hotel/929d4-61261509e9b5323dd53f1bf1/20220202-DSC04734_l.jpg"
+  ]
  },
  {
   "nama": "Thamrin Residence",
@@ -1807,7 +2233,15 @@ window.APARTEMEN = [
     5,
     5
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/thamrin-residence-4ftGOepfIc24cS4SANh25iBqYcHRWUpizxNmcyhA.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/thamrin-residence-3jVrgoY6Bw0x5Ex9Usvy2LulmVsJfiOL8dwWLDdk.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-rhLoamvwRafUaejSZkFj142I9OCv1jyPw2M2LEBJ.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-kGbGAPxjYxhT1Q5D3RLAkjeXfOOAmclvGNHithsY.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-bzoyUSzxuB0E5EqLFmW2gNnHi2Nnk6RlgIBfgiX6.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-Yek6LahxH40E44Nd7FV9BZ31PAYIn5YJO4Qu9tQy.png"
+  ]
  },
  {
   "nama": "Slipi Apartment",
@@ -1834,7 +2268,10 @@ window.APARTEMEN = [
     10,
     15
    ]
-  }
+  },
+  "foto": [
+   "https://cdn.travelio.id/building/4667f-5ba07b58fde55d01964a8515/apartment-slipi_l.jpg"
+  ]
  },
  {
   "nama": "Maqna Residence",
@@ -1861,7 +2298,14 @@ window.APARTEMEN = [
     25,
     35
    ]
-  }
+  },
+  "foto": [
+   "https://cdn.travelio.id/building/bc858-5bfbb3447ecc953020e1f70c/maqna-residence_l.jpg",
+   "https://cdn.travelio.id/hotel/96c59-698b068bf5221dca4d1e6878/DSC02633_l.jpg",
+   "https://cdn.travelio.id/hotel/9e1ad-698b068bf5221dca4d1e6878/805-1-_l.jpg",
+   "https://cdn.travelio.id/hotel/6669c-698b068bf5221dca4d1e6878/805-5-_l.jpg",
+   "https://cdn.travelio.id/hotel/11814-698b068bf5221dca4d1e6878/DSC02630_l.jpg"
+  ]
  },
  {
   "nama": "Thamrin Residence",
@@ -1888,7 +2332,15 @@ window.APARTEMEN = [
     5,
     5
    ]
-  }
+  },
+  "foto": [
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/thamrin-residence-4ftGOepfIc24cS4SANh25iBqYcHRWUpizxNmcyhA.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/thamrin-residence-3jVrgoY6Bw0x5Ex9Usvy2LulmVsJfiOL8dwWLDdk.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/lobby-rhLoamvwRafUaejSZkFj142I9OCv1jyPw2M2LEBJ.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-kGbGAPxjYxhT1Q5D3RLAkjeXfOOAmclvGNHithsY.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-bzoyUSzxuB0E5EqLFmW2gNnHi2Nnk6RlgIBfgiX6.png",
+   "https://d2jgpj59n9tcev.cloudfront.net/apartment/1/swimming-pool-Yek6LahxH40E44Nd7FV9BZ31PAYIn5YJO4Qu9tQy.png"
+  ]
  }
 ];
 window.KOS = [
@@ -1918,7 +2370,8 @@ window.KOS = [
     25,
     40
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost KK Kembangan",
@@ -1946,7 +2399,8 @@ window.KOS = [
     25,
     35
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost Fazhaifa Tipe A",
@@ -1974,7 +2428,8 @@ window.KOS = [
     25,
     40
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost Bapak Topik Tipe A",
@@ -2002,7 +2457,8 @@ window.KOS = [
     30,
     40
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost Babeh Mamat 1",
@@ -2030,7 +2486,8 @@ window.KOS = [
     25,
     35
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost Pasar Meruya",
@@ -2058,7 +2515,8 @@ window.KOS = [
     25,
     40
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost Andini (Tipe C/B/A)",
@@ -2086,7 +2544,8 @@ window.KOS = [
     25,
     35
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost Mbr Raysha",
@@ -2114,7 +2573,8 @@ window.KOS = [
     30,
     45
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost Yans Meruya Tipe B",
@@ -2142,7 +2602,8 @@ window.KOS = [
     30,
     40
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost Singgahsini Meruya Selatan (Tipe C/A/B)",
@@ -2170,7 +2631,8 @@ window.KOS = [
     30,
     45
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost A 3 (Tipe A/B)",
@@ -2198,7 +2660,8 @@ window.KOS = [
     25,
     40
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost Aliyah Tipe 25",
@@ -2226,7 +2689,8 @@ window.KOS = [
     30,
     45
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost Mirnanda Residence Studio Room",
@@ -2254,7 +2718,8 @@ window.KOS = [
     25,
     40
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost Azikra Tipe A",
@@ -2282,7 +2747,8 @@ window.KOS = [
     30,
     40
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost Griya Intan",
@@ -2310,7 +2776,8 @@ window.KOS = [
     25,
     40
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost Cozy Home Susilo",
@@ -2338,7 +2805,8 @@ window.KOS = [
     15,
     25
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost Gelong Baru Utara Tipe Standart",
@@ -2366,7 +2834,8 @@ window.KOS = [
     15,
     20
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost Singgahsini Meruya Utara 9 Tipe C",
@@ -2394,7 +2863,8 @@ window.KOS = [
     30,
     40
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Rukita Idazoe One Kramat Sentiong (Regular Single A)",
@@ -2422,7 +2892,15 @@ window.KOS = [
     15,
     20
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/14931457-d9b.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/936201c5-2f2.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/97162da7-95c.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/d33a6123-7ba.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/1deb1b93-8af.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/4273a122-341.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Kost Rumah Shanum Puri",
@@ -2450,7 +2928,8 @@ window.KOS = [
     25,
     40
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Sixty House Puri (Rukita)",
@@ -2478,7 +2957,15 @@ window.KOS = [
     25,
     35
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/d4f63757-3d07-4805-91e4-d263823d16d8.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/e592706f-e3d.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/d9ab1574-8a0.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/89afe5f5-f8f.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/547da84e-368.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/eca3be06-004.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Rukita Gafa Residence Paseban",
@@ -2506,7 +2993,15 @@ window.KOS = [
     15,
     20
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/59ef4d4d-602.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/2878bcd8-b84.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/f14f2528-c06.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/0ec1ec0b-edd.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/ac4078ac-3411-4ff7-9be3-ea562dfac2d7.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/9fe726a1-c55f-4265-9612-c75a07ea97f8.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Rukita ISK House Kemayoran (Pocket Loft)",
@@ -2534,7 +3029,15 @@ window.KOS = [
     15,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/1d775844-d33.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/79aba50d-5f8.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/a88e047b-8a8.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/2dede639-cc3.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/2da959d8-868.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/c2e67904-1e8.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Kos Putri Mandala Tomang",
@@ -2562,7 +3065,8 @@ window.KOS = [
     15,
     20
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost Paviliun Tomang",
@@ -2590,7 +3094,8 @@ window.KOS = [
     15,
     20
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Rukita Wisma Storia Kwitang Senen",
@@ -2618,7 +3123,15 @@ window.KOS = [
     10,
     15
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/766f4b83-598.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/3236cc64-7a5a-4387-a6e8-67b62b39b27d.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/4cfdb396-2699-4094-ab18-7b14fd29cbf7.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/8133f60f-b36a-48cc-8adf-3ce66454c767.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/bd6043a9-9a81-4789-a5b7-090083232ba2.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/c1300ffc-d41.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Rukita Bu Mangku Home Kemayoran (Regular/Superior Queen KM dalam)",
@@ -2646,7 +3159,15 @@ window.KOS = [
     20,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/af3b114a-b30.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/e92d50a3-161.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/2cb332dd-5e0.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/421c5879-462.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/d54f6072-06d.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/d302b31a-852.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Kost Griya Hikari Tanjung Duren",
@@ -2674,7 +3195,8 @@ window.KOS = [
     20,
     30
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost Maharani Tipe A",
@@ -2702,7 +3224,8 @@ window.KOS = [
     30,
     45
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "The Kedoya Residence (Rukita)",
@@ -2730,7 +3253,15 @@ window.KOS = [
     20,
     30
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/011084a1-bf85-4bad-b4b4-60c02393a91f.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/380efad4-2288-4c73-98a2-5ef3d2da5366.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/25fb778c-19df-466a-a528-db843fa6bf8b.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/8d1bf56e-bf02-40d5-8351-0e1f8913241d.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/5999edf4-dfb5-48b4-ac5e-4a1a369f99ef.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/fc8e8099-958a-447f-8d84-4d934f47df21.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Uma Kost Alamanda Alpukat (Rukita) - Pocket Single C",
@@ -2758,7 +3289,15 @@ window.KOS = [
     20,
     30
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/dad6eb8f-ca7.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/a20bb320-f2a.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/357e7221-0e4.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/88c89b91-a57.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/3dd2790d-85d.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/e84a1ab1-1fe.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Rukita Uma Kost Spoor Stay Kemayoran",
@@ -2786,7 +3325,15 @@ window.KOS = [
     15,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/4d72ba47-e21f-48bb-9607-6c68cbf23529.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/5b2de834-5fad-4d0b-8b1c-c9c12b7ed106.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/713dfa18-f869-48c3-b332-571ef9cd56c1.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/76df26bf-6676-4a40-867d-3f6f86ecf9ad.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/999c0e75-6a88-4417-a13e-61ec6d5687ef.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/c9938185-d532-4db5-8d77-124ae6b8026f.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Kost Singgahsini Keagungan 20A Tipe B",
@@ -2814,7 +3361,8 @@ window.KOS = [
     15,
     25
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Muwardi 213 House Grogol (Rukita)",
@@ -2842,7 +3390,15 @@ window.KOS = [
     15,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/72fc7567-b64.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/2c754995-c0e.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/4f2f60b8-d9c.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/3207dde5-cb8.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/b03189a0-bc5.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/0c4219ac-162.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Kost In The Tawakal 6A Tipe Deluxe",
@@ -2870,7 +3426,8 @@ window.KOS = [
     15,
     25
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Rukita Bione Paseban Senen",
@@ -2898,7 +3455,15 @@ window.KOS = [
     15,
     20
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/cef73b63-7b7.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/a6285d9c-c3c.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/b2303914-b06.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/e147762b-484.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/b5362ce9-385.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/e619c028-53f.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Kost Moregot",
@@ -2926,7 +3491,8 @@ window.KOS = [
     20,
     25
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost Casa Meruya Tipe 1",
@@ -2954,7 +3520,8 @@ window.KOS = [
     25,
     40
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost Singgahsini Keagungan 20A Tipe A",
@@ -2982,7 +3549,8 @@ window.KOS = [
     15,
     25
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost Singgahsini Apel 166 Tipe A",
@@ -3010,7 +3578,8 @@ window.KOS = [
     20,
     25
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost Abdi Susilo Residence Tipe C",
@@ -3038,7 +3607,8 @@ window.KOS = [
     15,
     25
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Rukita The Horizon Kemayoran (tipe KM dalam)",
@@ -3066,7 +3636,15 @@ window.KOS = [
     20,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/4d16c71a-2bd.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/b6dc3518-5fb.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/9e945e1c-8c1.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/d4a2ea8e-564.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/7ee82e94-6be.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/5b161785-4f2.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Rukita Miel Home Tomang - Regular Single A",
@@ -3094,7 +3672,15 @@ window.KOS = [
     15,
     20
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/9ef76bb7-c00.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/ebe0fa46-7f9.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/9bc99690-3dd.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/eb9d3b65-ebc.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/346a6b5c-682.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/ae8e6975-357.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Kost Blossom Home",
@@ -3122,7 +3708,8 @@ window.KOS = [
     15,
     20
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost Abdi Muwardi Residence Tipe A1 (Abdihome)",
@@ -3150,7 +3737,8 @@ window.KOS = [
     15,
     25
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Rukita Griya Matraman Menteng",
@@ -3178,7 +3766,15 @@ window.KOS = [
     15,
     20
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/1c8e8b4d-45a.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/0330c1a4-c57.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/02b6ddcb-30d.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/c61f911e-811.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/cfa0d854-bd4.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/4afc5048-98c.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Kost Singgahsini Her Space Meruya",
@@ -3206,7 +3802,8 @@ window.KOS = [
     25,
     40
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "JMB Stays Meruya (Rukita)",
@@ -3234,7 +3831,15 @@ window.KOS = [
     30,
     40
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/de1fe399-151f-4eea-9048-a1ab240de97a.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/2823dc2b-9794-4563-9d59-0f4c0cfdb119.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/b9d1a9b0-522a-4422-bfcb-7e4f0802f59d.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/474faa28-5800-429d-9b8d-fe9b892c10dd.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/018981c2-450d-4cf6-88b5-8dd3fc1fb7d0.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/e9750ffc-718d-4bbe-9177-eb74ed0c7d0f.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Rukita Widjaya Kebon Jeruk - Pocket Full B",
@@ -3262,7 +3867,15 @@ window.KOS = [
     20,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/2ef57789-e11.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/a34b5776-d5e.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/df0fe1b6-f93.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/bef7bc59-b91.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/d705b1e4-186.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/8199e175-a91.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Kost 21 Residence Tomang (Rukita) - Regular Single A",
@@ -3290,7 +3903,15 @@ window.KOS = [
     15,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/fe54ee0c-147d-4aba-a6ad-66c8801cd0a5.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/2fb41500-49c9-4c8d-bc73-2d4b745e5a38.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/e0d5f64b-3ef0-4580-b1f1-fd25154f3879.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/30014066-af78-4adc-a3b6-5dea54c65463.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/37bea2cb-3eb7-4d7c-8aab-e3390d4c5815.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/e3e7b032-3c23-4083-a3bd-69f4995a0223.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Autumn Tawakal 81 Tomang (Rukita)",
@@ -3318,7 +3939,15 @@ window.KOS = [
     15,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/cfbf832a-de4.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/2e700aad-526.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/4a0ad2e8-bd5.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/28629e5e-7ac.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/54836bac-732.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/5d1806a2-f89.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Kost Go Premium Puri",
@@ -3346,7 +3975,8 @@ window.KOS = [
     25,
     35
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Rukita Denali Kemanggisan Slipi",
@@ -3374,7 +4004,15 @@ window.KOS = [
     15,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/6e9adda5-ce3.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/12cb68a9-9b6b-47bc-a98d-c68181e33f01.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/d0c53827-baa.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/3afd6a03-e85.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/0ec346e3-b5d.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/ee0ab889-508.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Rukita Tropis Tanjung Duren - Compact Single",
@@ -3402,7 +4040,15 @@ window.KOS = [
     15,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/f3243673-ddf.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/ad3b59f3-b98.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/d5ae5d5d-620.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/082311cf-6db.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/3baa0c42-f43.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/de9667db-803.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Rukita Prapatan Home Kwitang (Regular Single B)",
@@ -3430,7 +4076,15 @@ window.KOS = [
     15,
     20
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/eb9c0f30-045.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/2d20a1c6-56e.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/98e42899-b37.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/57030d46-346.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/e3d163b6-f16.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/994cdde9-c8e.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Rukita Little House Tomang",
@@ -3458,7 +4112,15 @@ window.KOS = [
     10,
     15
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/aade392c-547.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/6491ebb3-f5b.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/e23d4628-301.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/2e343e66-250.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/c821ac68-86a.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/f43d62bf-0d5.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Rukita Kramat Two House 61 Kwitang (Regular Twin A)",
@@ -3486,7 +4148,15 @@ window.KOS = [
     10,
     15
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/0328bc6b-2af.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/35ed895b-34b4-4b85-9958-6940d1efa9a2.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/4de1b391-d146-4152-a00d-8a916fb6fbb4.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/6f9aeec5-40e1-4fd1-828b-f1ed435353d7.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/fa66d77f-2102-4099-8230-f907d68e4dd7.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/18e9ef94-3454-4233-9363-6a7495f34b20.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Rukita Winter Tawakal Tomang - Regular Single B (F)",
@@ -3514,7 +4184,15 @@ window.KOS = [
     15,
     20
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/a6943c05-0a9.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/459fbd60-496.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/d5e68b0c-2f6.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/177d15df-640.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/e00b31ac-e4a.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/f7006fac-23f.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Kost Burgundy 2 Tipe VIP",
@@ -3542,7 +4220,8 @@ window.KOS = [
     15,
     20
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost Nicole Tanah Abang",
@@ -3570,7 +4249,8 @@ window.KOS = [
     5,
     10
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Casa Kota Residence Mangga Besar (Rukita)",
@@ -3598,7 +4278,15 @@ window.KOS = [
     15,
     25
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/76ef338b-e60.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/c8d53d6b-878.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/b668d199-c36.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/363f35bd-a31.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/8ad2fa0b-58e.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/3ca56ce4-fc7.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Kost Saphire House (Tipe A/B Executive)",
@@ -3626,7 +4314,8 @@ window.KOS = [
     25,
     40
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Kost Kings Room",
@@ -3654,7 +4343,8 @@ window.KOS = [
     25,
     40
    ]
-  }
+  },
+  "foto": []
  },
  {
   "nama": "Rukita Patriot Kebon Kacang",
@@ -3682,7 +4372,15 @@ window.KOS = [
     5,
     5
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/15e39b55-e18.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/c2b60d65-972.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/4973bc23-48a.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/ef241c3e-099.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/0506b263-e0e.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/3c2337d8-492.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Rukita Twin Park Meruya",
@@ -3710,7 +4408,15 @@ window.KOS = [
     30,
     45
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/e958ae84-61a.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/7edf1f4a-639.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/eef02dda-919.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/e2e2cfd8-c0f.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/7ccd7152-a29.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/f30d248e-76a.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Rukita Centro Living Kebon Kacang",
@@ -3738,7 +4444,15 @@ window.KOS = [
     5,
     10
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/c62b4aa5-eb2.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/36b85b80-309.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/5f9a74c0-fc2.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/60797a8e-9ff.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/4b7b76d3-b95.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/39035ff4-5a2.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Rukita Lulu House Kwitang Senen",
@@ -3766,7 +4480,15 @@ window.KOS = [
     10,
     15
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/0260019d-61d.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/8158ecd1-05e.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/3b1d8a9f-845.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/ca66e84d-171.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/c0f5729a-7c0.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/d6f175f7-9d1.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Rukita Martapura Coliving Thamrin",
@@ -3794,7 +4516,15 @@ window.KOS = [
     5,
     10
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/13c5cc4c-dd3.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/b927b8a9-aeb.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/361dbf73-ab5.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/d056d10d-4d4.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/02b645e3-7c0.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/499b25b3-173.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Rukita Juana House Menteng",
@@ -3822,7 +4552,15 @@ window.KOS = [
     5,
     10
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/fd6749e6-4c8.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/e79d7922-391.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/1db2cde0-8eb.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/38bdbafa-671.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/0709fd2f-24a.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/caecdda4-c89.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Rukita Kudus Menteng",
@@ -3850,7 +4588,15 @@ window.KOS = [
     5,
     10
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/c4c7313f-440.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/04a0b4b2-6d7.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/81720db0-ac4.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/0d54b011-492.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/c16c36b6-cf1.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/Rukita-Menteng-Kudus-4_Maret2020_3_edited.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Rukita Purwodadi Mansion Menteng",
@@ -3878,7 +4624,15 @@ window.KOS = [
     5,
     10
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/Rukita-Purwodadi-Mansion-Menteng_September2021_41_edited.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/Rukita-Purwodadi-Mansion-Menteng_September2021_17_edited.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/Rukita-Purwodadi-Mansion-Menteng_September2021_13_edited.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/Rukita-Purwodadi-Mansion-Menteng_September2021_21_edited.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/Rukita-Purwodadi-Mansion-Menteng_September2021_25_edited.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/Rukita-Purwodadi-Mansion-Menteng_September2021_43_edited.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Rukita Skyview Benhil",
@@ -3906,7 +4660,15 @@ window.KOS = [
     10,
     15
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/609a635d-fa5.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/8115af4c-57c.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/d95de9d7-5b3.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/e495ca10-ab2.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/7e4f52d5-224.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/4a4ef0c0-927.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Rukita Mori Haus Benhil",
@@ -3934,7 +4696,15 @@ window.KOS = [
     10,
     15
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/1ff88309-1197-46b2-892f-a221e2f8fc55.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/b964e0bb-ac8f-4559-a4a5-0da7aa6ca412.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/e6d89333-0dab-4fd2-84cf-eb5806b2bc01.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/81ece64a-a6fb-4f6a-ad7b-6e1870d5c980.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/b5a7fa31-764c-45d9-b4dc-71988dee76cf.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/bebe7174-70f9-4825-a7cc-7f575d29202f.jpg?tr=w-900"
+  ]
  },
  {
   "nama": "Rukita Seven Residence Benhil",
@@ -3962,6 +4732,14 @@ window.KOS = [
     10,
     15
    ]
-  }
+  },
+  "foto": [
+   "https://images.rukita.co/buildings/building/f4d13166-f7e.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/22d52e50-209.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/bacbbbd1-64e.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/4caa4964-771.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/ee485fd8-09f.jpg?tr=w-900",
+   "https://images.rukita.co/buildings/roomvariantphoto/photo/a2c78a67-1c9.jpg?tr=w-900"
+  ]
  }
 ];

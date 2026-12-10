@@ -56,6 +56,17 @@
   @media (max-width:600px){ h1{font-size:21px} #map{height:280px} .sep{display:none} }
 .gi{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;background:#f1f5f9;border-radius:8px;padding:6px 8px;margin:6px 0;font-size:13px}.gi b{width:100%;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:#475569}.gi small{color:#64748b}
 .kat{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.chip.big{font-size:15px;padding:9px 16px}
+.ph{position:relative;margin:-14px -16px 6px;height:180px;border-radius:14px 14px 0 0;overflow:hidden;background:#e2e8f0;cursor:zoom-in}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph .n{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.65);color:#fff;font-size:12px;padding:3px 8px;border-radius:99px}
+.ph.none{cursor:default;display:flex;align-items:center;justify-content:center;color:#64748b;font-size:13px;height:70px}
+.ph.none a{color:#334155}
+.card .rank,.card .fav{z-index:2;background:rgba(255,255,255,.9);border-radius:99px;padding:2px 8px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;z-index:9999}
+#lb.on{display:flex}#lb img{max-width:94vw;max-height:84vh;border-radius:8px}
+#lb button{position:absolute;background:rgba(255,255,255,.15);color:#fff;border:0;font-size:28px;width:48px;height:48px;border-radius:99px;cursor:pointer}
+#lb .x{top:14px;right:14px}#lb .p{left:12px}#lb .nx{right:12px}
+#lb .cap{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#fff;font-size:14px}
 </style>
 </head>
 <body>
@@ -102,6 +113,7 @@
   <footer id="foot"></footer>
 </main>
 
+<div id="lb"><button class="x" aria-label="Tutup">×</button><button class="p" aria-label="Sebelumnya">‹</button><img alt=""><button class="nx" aria-label="Berikutnya">›</button><div class="cap"></div></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="data.js"></script>
 <script>
@@ -180,6 +192,7 @@ function render(){
     const fk = d.nama+"|"+d.tipe;
     const c = document.createElement("article"); c.className="card"; c.id="c"+d.id;
     c.innerHTML = `
+      ${d.foto?.length?`<div class="ph"><img src="${d.foto[0]}" loading="lazy" alt="Foto ${d.nama}" onerror="this.parentNode.classList.add('none');this.remove()"><span class="n">📷 ${d.foto.length}</span></div>`:`<div class="ph none">${d.sumber?`Foto ada di <a href="${d.sumber}" target="_blank" rel="noopener">&nbsp;iklan aslinya ↗</a>`:"Belum ada foto"}</div>`}
       <span class="rank">#${i+1}</span>
       <button class="fav ${favs.has(fk)?"on":""}" title="Simpan ke favorit">★</button>
       <div><span class="tag ${a.cls}">${a.label}</span><span class="tag ghost">${d.tipe}</span>${d.luas_m2?`<span class="tag ghost">${d.luas_m2} m²</span>`:""}${d.kategori==="Kos"?"":`<span class="tag ghost">${d.furnish||"-"}</span>`}</div>
@@ -191,18 +204,27 @@ function render(){
       <div class="meta">🚆 ${d.akses||"-"}</div>
       <div class="note">${d.catatan||""}</div>
       ${d.sumber?`<a href="${d.sumber}" target="_blank" rel="noopener">Lihat sumber listing ↗</a>`:""}`;
+    const ph=c.querySelector(".ph:not(.none)"); if(ph) ph.onclick=ev=>{ev.stopPropagation(); openLb(d,0);};
     c.querySelector(".fav").onclick = ev => { ev.stopPropagation();
       favs.has(fk)?favs.delete(fk):favs.add(fk); localStorage.setItem(favKey, JSON.stringify([...favs])); render(); };
     list.appendChild(c);
     if(d.lat && d.lng){
       const m = L.circleMarker([d.lat,d.lng],{radius:8,color:"#fff",weight:2,fillColor:a.color,fillOpacity:.9}).addTo(layer)
-        .bindPopup(`<b>${d.nama}</b><br>${d.tipe} · ${rp(d.harga_min)}/bln${d.gi?`<br>Ke GI: 🏍️ ${rg(d.gi.motor)} · 🚗 ${rg(d.gi.mobil)}`:""}`);
+        .bindPopup(`${d.foto?.length?`<img src="${d.foto[0]}" style="width:200px;height:110px;object-fit:cover;border-radius:6px;display:block;margin-bottom:4px">`:""}<b>${d.nama}</b><br>${d.tipe} · ${rp(d.harga_min)}/bln${d.gi?`<br>Ke GI: 🏍️ ${rg(d.gi.motor)} · 🚗 ${rg(d.gi.mobil)}`:""}`);
       m.on("click",()=>{ const el=document.getElementById("c"+d.id); el.scrollIntoView({behavior:"smooth",block:"center"});
         document.querySelectorAll(".card.hi").forEach(x=>x.classList.remove("hi")); el.classList.add("hi"); });
     }
   });
 }
 foot.textContent = "Data dikumpulkan " + (window.APARTEMEN_UPDATED || "") + ". Harga bisa berubah — cek ulang ke agen/pemilik sebelum survei.";
+let lbD=null,lbI=0; const lb=document.getElementById("lb");
+function showLb(){ lb.querySelector("img").src=lbD.foto[lbI]; lb.querySelector(".cap").textContent=`${lbD.nama} · ${lbI+1}/${lbD.foto.length}`; }
+function openLb(d,i){ lbD=d; lbI=i; showLb(); lb.classList.add("on"); }
+const lbStep=k=>{ lbI=(lbI+k+lbD.foto.length)%lbD.foto.length; showLb(); };
+lb.querySelector(".p").onclick=e=>{e.stopPropagation();lbStep(-1)}; lb.querySelector(".nx").onclick=e=>{e.stopPropagation();lbStep(1)};
+lb.querySelector(".x").onclick=()=>lb.classList.remove("on"); lb.onclick=e=>{ if(e.target===lb) lb.classList.remove("on"); };
+document.addEventListener("keydown",e=>{ if(!lb.classList.contains("on")) return; if(e.key==="Escape") lb.classList.remove("on"); if(e.key==="ArrowLeft") lbStep(-1); if(e.key==="ArrowRight") lbStep(1); });
+let tx=null; lb.addEventListener("touchstart",e=>tx=e.touches[0].clientX); lb.addEventListener("touchend",e=>{ if(tx==null) return; const dx=e.changedTouches[0].clientX-tx; if(Math.abs(dx)>40) lbStep(dx<0?1:-1); tx=null; });
 setKat(state.kat);
 </script>
 </body>
