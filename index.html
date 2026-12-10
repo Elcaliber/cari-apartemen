@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cari Apartemen — Jakpus · Jakbar · Puri</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+  :root{
+    --bg:#f6f4ef; --card:#fff; --ink:#1d1d1f; --muted:#6b6b70; --line:#e6e2d9;
+    --accent:#0f6e5c; --accent-soft:#e3f1ec;
+    --pusat:#c2410c; --barat:#1d4ed8; --puri:#7c3aed; --star:#e0a100;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+  header{padding:28px 20px 8px;max-width:1200px;margin:0 auto}
+  h1{margin:0 0 4px;font-size:26px;letter-spacing:-.3px}
+  .sub{color:var(--muted);margin:0}
+  main{max-width:1200px;margin:0 auto;padding:12px 20px 60px}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:14px 0}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+  .stat .k{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.4px}
+  .stat .v{font-size:20px;font-weight:650;margin-top:2px}
+  .stat .v small{font-size:12px;font-weight:500;color:var(--muted)}
+  .controls{position:sticky;top:0;z-index:500;background:var(--bg);padding:10px 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-bottom:1px solid var(--line)}
+  .chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 12px;cursor:pointer;font:inherit;font-size:14px}
+  .chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .grp{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+  .sep{width:1px;height:24px;background:var(--line);margin:0 4px}
+  input[type=search],select{font:inherit;font-size:14px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+  input[type=search]{min-width:180px}
+  .budget{display:flex;align-items:center;gap:8px;font-size:14px}
+  .budget output{font-weight:600;min-width:92px}
+  #map{height:380px;border-radius:14px;border:1px solid var(--line);margin:14px 0}
+  .count{color:var(--muted);font-size:14px;margin:6px 0 10px}
+  .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;position:relative}
+  .card.hi{outline:2px solid var(--accent)}
+  .rank{position:absolute;top:14px;right:48px;font-size:12px;color:var(--muted)}
+  .fav{position:absolute;top:8px;right:10px;border:0;background:none;font-size:22px;cursor:pointer;color:#cfcac0;line-height:1}
+  .fav.on{color:var(--star)}
+  .tag{display:inline-block;font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;color:#fff;margin-right:4px}
+  .t-pusat{background:var(--pusat)} .t-barat{background:var(--barat)} .t-puri{background:var(--puri)}
+  .tag.ghost{background:#f0ede6;color:var(--ink)}
+  .name{font-weight:650;font-size:17px;margin:2px 60px 0 0}
+  .price{font-size:20px;font-weight:700;color:var(--accent)}
+  .price small{font-size:13px;color:var(--muted);font-weight:500}
+  .meta{font-size:13px;color:var(--muted)}
+  .note{font-size:14px}
+  .card a{color:var(--accent);font-size:13px;text-decoration:none}
+  .card a:hover{text-decoration:underline}
+  .tips{background:var(--accent-soft);border-radius:12px;padding:14px 16px;margin-top:26px;font-size:14px}
+  .tips h3{margin:0 0 6px;font-size:15px}
+  .tips ul{margin:0;padding-left:18px}
+  footer{color:var(--muted);font-size:12px;margin-top:20px}
+  @media (max-width:600px){ h1{font-size:21px} #map{height:280px} .sep{display:none} }
+</style>
+</head>
+<body>
+<header>
+  <h1>🏢 Cari Apartemen Sewa</h1>
+  <p class="sub">Jakarta Pusat · Jakarta Barat · Puri — diurutkan dari yang paling murah. Harga = sewa per bulan.</p>
+</header>
+<main>
+  <section class="stats" id="stats"></section>
+
+  <div class="controls">
+    <div class="grp" id="areaChips"></div>
+    <span class="sep"></span>
+    <div class="grp" id="tipeChips"></div>
+    <span class="sep"></span>
+    <label class="budget">Maks <input type="range" id="budget" min="1000000" max="30000000" step="500000"><output id="budgetOut"></output></label>
+    <select id="sort">
+      <option value="min">Termurah dulu</option>
+      <option value="max">Termahal dulu</option>
+      <option value="jarak">Paling dekat Jakpus</option>
+    </select>
+    <input type="search" id="q" placeholder="Cari nama / daerah…">
+    <button class="chip" id="favOnly" aria-pressed="false">★ Favorit</button>
+  </div>
+
+  <div id="map"></div>
+  <div class="count" id="count"></div>
+  <section class="list" id="list"></section>
+
+  <section class="tips">
+    <h3>Catatan sebelum survei</h3>
+    <ul>
+      <li>Harga adalah kisaran dari iklan sewa (Rumah123, 99.co, Travelio, OLX, dll). Harga final tergantung unit, lantai, furnitur, dan nego.</li>
+      <li>Harga "mulai dari" yang paling murah sering berlaku untuk kontrak 12 bulan bayar di muka. Sewa bulanan fleksibel biasanya 10–30% lebih mahal.</li>
+      <li>Tanyakan: sudah termasuk IPL/service charge? Listrik token atau pascabayar? Deposit berapa bulan? Minimal sewa 6 atau 12 bulan?</li>
+      <li>Coba jalan dari apartemen ke kantor di jam berangkat (07.00–08.00) — macet Jakbar/Puri ke Jakpus bisa beda jauh dari Google Maps siang hari.</li>
+      <li>Tekan ★ untuk simpan shortlist (tersimpan di browser masing-masing).</li>
+    </ul>
+  </section>
+  <footer id="foot"></footer>
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="data.js"></script>
+<script>
+const AREAS = [
+  {key:"Jakarta Pusat", label:"Jakpus", cls:"t-pusat", color:"#c2410c"},
+  {key:"Jakarta Barat", label:"Jakbar", cls:"t-barat", color:"#1d4ed8"},
+  {key:"Puri", label:"Puri", cls:"t-puri", color:"#7c3aed"},
+];
+const TIPES = ["Studio","1BR","2BR","3BR"];
+const MONAS = [-6.1754, 106.8272]; // titik tengah Jakpus sebagai patokan jarak
+const rp = n => "Rp " + Math.round(n).toLocaleString("id-ID");
+const jt = n => (n/1e6).toLocaleString("id-ID",{maximumFractionDigits:1}) + " jt";
+const km = (a,b) => { const R=6371,t=x=>x*Math.PI/180; const dLa=t(b[0]-a[0]),dLo=t(b[1]-a[1]);
+  const h=Math.sin(dLa/2)**2+Math.cos(t(a[0]))*Math.cos(t(b[0]))*Math.sin(dLo/2)**2; return 2*R*Math.asin(Math.sqrt(h)); };
+
+const data = (window.APARTEMEN || []).map((d,i)=>({...d, id:i,
+  jarak: (d.lat && d.lng) ? km(MONAS,[d.lat,d.lng]) : null}));
+const favKey = "apt-fav-v1";
+let favs = new Set(JSON.parse(localStorage.getItem(favKey) || "[]"));
+const state = {areas:new Set(AREAS.map(a=>a.key)), tipes:new Set(TIPES), budget:0, sort:"min", q:"", favOnly:false};
+
+const maxPrice = Math.max(...data.map(d=>d.harga_min), 5e6);
+const budgetEl = document.getElementById("budget");
+budgetEl.max = Math.ceil(maxPrice/1e6)*1e6; budgetEl.value = budgetEl.max; state.budget = +budgetEl.value;
+
+function chip(parent, label, on, fn){ const b=document.createElement("button"); b.className="chip"; b.textContent=label;
+  b.setAttribute("aria-pressed", on); b.onclick=()=>{ fn(); b.setAttribute("aria-pressed", b.getAttribute("aria-pressed")!=="true"); render(); }; parent.appendChild(b); }
+AREAS.forEach(a=>chip(areaChips, a.label, true, ()=> state.areas.has(a.key)?state.areas.delete(a.key):state.areas.add(a.key)));
+TIPES.filter(t=>data.some(d=>d.tipe===t)).forEach(t=>chip(tipeChips, t, true, ()=> state.tipes.has(t)?state.tipes.delete(t):state.tipes.add(t)));
+budgetEl.oninput = e => { state.budget=+e.target.value; render(); };
+sort.onchange = e => { state.sort=e.target.value; render(); };
+q.oninput = e => { state.q=e.target.value.toLowerCase(); render(); };
+favOnly.onclick = () => { state.favOnly=!state.favOnly; favOnly.setAttribute("aria-pressed", state.favOnly); render(); };
+
+const map = L.map("map",{scrollWheelZoom:false}).setView([-6.18,106.78],12);
+L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"© OpenStreetMap"}).addTo(map);
+L.marker(MONAS,{title:"Monas (patokan Jakpus)"}).addTo(map).bindPopup("<b>Monas</b><br>Patokan jarak ke Jakpus");
+const layer = L.layerGroup().addTo(map);
+
+function filtered(){
+  let r = data.filter(d => state.areas.has(d.area) && state.tipes.has(d.tipe) && d.harga_min <= state.budget
+    && (!state.favOnly || favs.has(d.nama+"|"+d.tipe))
+    && (!state.q || (d.nama+" "+d.kecamatan+" "+d.area+" "+(d.catatan||"")).toLowerCase().includes(state.q)));
+  const s = state.sort;
+  r.sort((a,b)=> s==="max" ? b.harga_min-a.harga_min : s==="jarak" ? (a.jarak??99)-(b.jarak??99) : a.harga_min-b.harga_min);
+  return r;
+}
+
+function renderStats(){
+  const el = document.getElementById("stats"); el.innerHTML="";
+  const box=(k,v)=>{ const d=document.createElement("div"); d.className="stat"; d.innerHTML=`<div class="k">${k}</div><div class="v">${v}</div>`; el.appendChild(d); };
+  box("Total pilihan", data.length + " <small>unit tipe</small>");
+  AREAS.forEach(a=>{ const xs=data.filter(d=>d.area===a.key); if(!xs.length) return;
+    const m=xs.reduce((p,c)=>c.harga_min<p.harga_min?c:p);
+    box("Termurah " + a.label, jt(m.harga_min) + ` <small>${m.nama}</small>`); });
+}
+
+function render(){
+  budgetOut.textContent = jt(state.budget);
+  const r = filtered();
+  count.textContent = `${r.length} pilihan ditampilkan`;
+  list.innerHTML = ""; layer.clearLayers();
+  r.forEach((d,i)=>{
+    const a = AREAS.find(x=>x.key===d.area) || AREAS[0];
+    const fk = d.nama+"|"+d.tipe;
+    const c = document.createElement("article"); c.className="card"; c.id="c"+d.id;
+    c.innerHTML = `
+      <span class="rank">#${i+1}</span>
+      <button class="fav ${favs.has(fk)?"on":""}" title="Simpan ke favorit">★</button>
+      <div><span class="tag ${a.cls}">${a.label}</span><span class="tag ghost">${d.tipe}</span>${d.luas_m2?`<span class="tag ghost">${d.luas_m2} m²</span>`:""}<span class="tag ghost">${d.furnish||"-"}</span></div>
+      <div class="name">${d.nama}</div>
+      <div class="price">${rp(d.harga_min)}${d.harga_max&&d.harga_max>d.harga_min?` <small>– ${rp(d.harga_max)} /bln</small>`:` <small>/bln</small>`}</div>
+      <div class="meta">📍 ${d.kecamatan||""}${d.jarak!=null?` · ±${d.jarak.toFixed(1)} km dari Monas`:""}</div>
+      <div class="meta">🚆 ${d.akses||"-"}</div>
+      <div class="note">${d.catatan||""}</div>
+      ${d.sumber?`<a href="${d.sumber}" target="_blank" rel="noopener">Lihat sumber listing ↗</a>`:""}`;
+    c.querySelector(".fav").onclick = ev => { ev.stopPropagation();
+      favs.has(fk)?favs.delete(fk):favs.add(fk); localStorage.setItem(favKey, JSON.stringify([...favs])); render(); };
+    list.appendChild(c);
+    if(d.lat && d.lng){
+      const m = L.circleMarker([d.lat,d.lng],{radius:8,color:"#fff",weight:2,fillColor:a.color,fillOpacity:.9}).addTo(layer)
+        .bindPopup(`<b>${d.nama}</b><br>${d.tipe} · ${rp(d.harga_min)}/bln`);
+      m.on("click",()=>{ const el=document.getElementById("c"+d.id); el.scrollIntoView({behavior:"smooth",block:"center"});
+        document.querySelectorAll(".card.hi").forEach(x=>x.classList.remove("hi")); el.classList.add("hi"); });
+    }
+  });
+}
+foot.textContent = "Data dikumpulkan " + (window.APARTEMEN_UPDATED || "") + ". Harga bisa berubah — cek ulang ke agen/pemilik sebelum survei.";
+renderStats(); render();
+</script>
+</body>
+</html>
